@@ -290,7 +290,7 @@
     show($('week-card'), true);
   }
 
-  // ---------- Copy ----------
+  // ---------- Copy / Share ----------
 
   function weekAsText() {
     return store.current.days.map((d, i) => {
@@ -328,6 +328,16 @@
     setTimeout(() => { btn.textContent = '📋 Copier'; }, 1500);
   }
 
+  // Native share sheet (iOS: Messages, WhatsApp…). Text only, no URL,
+  // so Messages doesn't turn it into a link preview.
+  async function onShare() {
+    try {
+      await navigator.share({ title: 'Menu de la semaine', text: weekAsText() });
+    } catch (e) {
+      if (e.name !== 'AbortError') onCopy(); // cancelled: silent; other failure: copy instead
+    }
+  }
+
   // ---------- Init ----------
 
   async function loadMeals() {
@@ -358,6 +368,10 @@
     $('btn-new-week').addEventListener('click', newWeek);
     $('btn-copy').addEventListener('click', onCopy);
     $('btn-reset').addEventListener('click', resetHistory);
+    if (navigator.share) {
+      show($('btn-share'), true);
+      $('btn-share').addEventListener('click', onShare);
+    }
 
     const saved = readStore();
     if (saved) {
