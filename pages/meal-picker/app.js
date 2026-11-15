@@ -4,6 +4,7 @@
   const DAYS = ['Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi', 'Dimanche'];
   const STORAGE_KEY = 'mealPicker.week';
   const MAX_SAME_PROTEIN = 2;
+  const SHORTCUT_NAME = 'Ajouter aux courses'; // iOS Shortcut that adds each line to Reminders
 
   const $ = (id) => document.getElementById(id);
 
@@ -338,6 +339,26 @@
     }
   }
 
+  // ---------- Shopping list ----------
+
+  // One line per ingredient, in menu order, duplicates merged ("Viande rouge ×2").
+  function ingredientsAsText() {
+    const counts = new Map();
+    const add = (item) => counts.set(item, (counts.get(item) || 0) + 1);
+    for (const m of toMeals(dayIds(store.current.days))) {
+      if (!m.legume && !m.proteine) { add(m.nom); continue; }
+      if (m.legume) add(m.legume);
+      if (m.proteine) add(m.proteine);
+    }
+    return [...counts].map(([item, n]) => (n > 1 ? `${item} ×${n}` : item)).join('\n');
+  }
+
+  // Runs the iOS Shortcut, which turns each line into a reminder.
+  function onGroceries() {
+    const q = `name=${encodeURIComponent(SHORTCUT_NAME)}&input=text&text=${encodeURIComponent(ingredientsAsText())}`;
+    window.location.href = `shortcuts://run-shortcut?${q}`;
+  }
+
   // ---------- Init ----------
 
   async function loadMeals() {
@@ -371,6 +392,14 @@
     if (navigator.share) {
       show($('btn-share'), true);
       $('btn-share').addEventListener('click', onShare);
+    }
+    // shortcuts:// only does something on iPhone / iPad.
+    const isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent)
+      || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1); // iPadOS
+    if (isIOS) {
+      show($('btn-groceries'), true);
+      show($('shortcut-help'), true);
+      $('btn-groceries').addEventListener('click', onGroceries);
     }
 
     const saved = readStore();

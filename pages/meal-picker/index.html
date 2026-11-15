@@ -44,9 +44,20 @@
     <div class="row week-actions">
       <button id="btn-share" class="ghost hidden" type="button">📤 Partager</button>
       <button id="btn-copy" class="ghost" type="button">📋 Copier</button>
+      <button id="btn-groceries" class="ghost hidden" type="button">🛒 Courses</button>
       <button id="btn-new-week" class="ghost" type="button">🔄 Nouvelle semaine</button>
     </div>
   </section>
+
+  <details id="shortcut-help" class="help hidden">
+    <summary>Configurer le bouton 🛒 Courses</summary>
+    <ol>
+      <li>App Raccourcis → nouveau raccourci nommé exactement « Ajouter aux courses ».</li>
+      <li>Action « Séparer le texte » : Entrée du raccourci, par Nouvelles lignes.</li>
+      <li>Action « Répéter avec chaque élément ».</li>
+      <li>Dedans : « Ajouter un nouveau rappel » → Élément de répétition, liste « Courses ».</li>
+    </ol>
+  </details>
 
   <footer class="page-footer">
     <button id="btn-reset" class="link" type="button">Réinitialiser l'historique</button>

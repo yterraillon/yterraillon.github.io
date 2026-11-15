@@ -130,6 +130,11 @@ button.link {
 button.link:hover { color: var(--ink); }
 button.link:active { transform: none; box-shadow: none; }
 
+.help { color: var(--muted); font-size: .85rem; margin-top: 8px; }
+.help summary { cursor: pointer; font-weight: 600; padding: 12px 4px; }
+.help ol { margin: 0; padding-left: 20px; }
+.help li { margin: 2px 0; }
+
 .page-footer { display: flex; justify-content: center; margin-top: 8px; }
 
 button.icon {
