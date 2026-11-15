@@ -150,6 +150,16 @@
     } catch (e) {}
   }
 
+  // Forgets the displayed menu and the previous week: the next draw ignores any history.
+  function resetHistory() {
+    if (!confirm('Effacer le menu et l\'historique ? Le prochain tirage ne tiendra plus compte de la semaine précédente.')) return;
+    store = { current: null, previous: null };
+    single = null;
+    try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+    show($('week-card'), false);
+    show($('single'), false);
+  }
+
   function readStore() {
     let raw;
     try {
@@ -347,6 +357,7 @@
     $('btn-week').addEventListener('click', newWeek);
     $('btn-new-week').addEventListener('click', newWeek);
     $('btn-copy').addEventListener('click', onCopy);
+    $('btn-reset').addEventListener('click', resetHistory);
 
     const saved = readStore();
     if (saved) {
