@@ -1,16 +1,16 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Présidentielle 2027 : David Lisnard engrange les ralliements",
-          "summary": "Le candidat David Lisnard fait une percée chez les parlementaires et dévoile son programme axé sur la sécurité et l'immigration, tandis qu'Attal exclut tout retrait de sa candidature."
+          "title": "Violences autour du banquet du Canon français à Biarritz",
+          "summary": "Heurts en marge du banquet du Canon français : un policier hospitalisé, quatre gardes à vue, Laurent Nuñez condamne des « violences extrêmes » et la droite et le RN accusent l'extrême gauche."
         },
         {
-          "title": "Le Sénat vote une taxe sur les détenus",
-          "summary": "Les sénateurs ont adopté une mesure prévoyant de faire payer aux détenus cinq euros par jour passé en prison."
+          "title": "Convention des jeunes RN perturbée à Paris",
+          "summary": "Des heurts ont fait plusieurs blessés et conduit à 12 interpellations ; Marine Le Pen demande aux jeunes RN de ne « jamais » se poser en « victimes »."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "Ukraine : Poutine exhibe un nouveau sous-marin nucléaire",
-          "summary": "Le président russe a présenté un nouveau sous-marin nucléaire, Volodymyr Zelensky le comparant en retour à Hitler."
+          "title": "Législatives en Espagne : Pedro Sanchez dos au mur",
+          "summary": "Les Espagnols votent avec une participation de 45,75 % à la mi-journée, en hausse ; Pedro Sanchez est en difficulté face à l'alliance du Parti populaire et de l'extrême droite."
         },
         {
-          "title": "Afghanistan : dix enfants tués près d'une école",
-          "summary": "Une explosion survenue près d'une école a fait dix morts parmi des enfants et une centaine de blessés."
+          "title": "Référendum en Suisse sur la TVA",
+          "summary": "Les Suisses se prononcent sur une hausse de la TVA destinée à financer un treizième mois de retraite."
         }
       ]
     },
@@ -31,12 +31,8 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "Préavis de grève dans les aéroports parisiens à Noël",
-          "summary": "Un préavis de grève a été déposé dans les aéroports de Paris pour le début des vacances de fin d'année."
-        },
-        {
-          "title": "Jura : une erreur francs-euros fait exploser la taxe foncière",
-          "summary": "Dans le Jura, l'administration fiscale a confondu francs et euros, provoquant une hausse spectaculaire de la taxe foncière de contribuables."
+          "title": "Mobilisation du 1er décembre sans impact sur les transports",
+          "summary": "La SNCF et la RATP assurent que la mobilisation prévue le 1er décembre n'aura « pas d'impact » sur la circulation des transports."
         }
       ]
     },
@@ -44,12 +40,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Violents heurts à Biarritz autour du « Canon français »",
-          "summary": "Des manifestations contre un banquet du « Canon français » ont dégénéré à Biarritz, faisant au moins huit policiers blessés, dont un par arme blanche."
+          "title": "Affaire Boulin : le corps de l'ancien ministre exhumé",
+          "summary": "Le corps de l'ancien ministre Robert Boulin a été exhumé afin d'être autopsié, nouvelle étape dans cette affaire ancienne."
         },
         {
-          "title": "Nouvelle mobilisation contre les violences faites aux femmes",
-          "summary": "Des associations appellent à un « raz-de-marée féministe » lors d'une nouvelle journée de mobilisation ce samedi."
+          "title": "Procès d'Émilie König",
+          "summary": "Le procès d'Émilie König revient sur la façon dont elle est devenue une figure de l'organisation État islamique."
         }
       ]
     },
@@ -57,12 +53,8 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "Telegram alerte sur un risque de piratage des iPhone",
-          "summary": "La messagerie Telegram avertit les utilisateurs d'iPhone contre un risque de piratage massif."
-        },
-        {
-          "title": "Elon Musk promet des actions SpaceX aux enfants américains",
-          "summary": "Le patron de SpaceX a promis d'offrir deux actions de son entreprise spatiale à « chaque enfant en Amérique »."
+          "title": "GTA 6 : des joueurs s'acharnent sur les personnages féminins",
+          "summary": "Le comportement de certains joueurs de GTA 6 envers les personnages féminins interroge sur des « intentions malsaines »."
         }
       ]
     },
@@ -70,12 +62,12 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "Mannarino et Moutet critiqués pour un tournoi en Russie",
-          "summary": "Les tennismen français Adrian Mannarino et Corentin Moutet sont vivement critiqués pour avoir participé à un tournoi organisé en Russie."
+          "title": "Rugby : finale France-Afrique du Sud",
+          "summary": "Les Bleus, avec le retour d'Antoine Dupont, affrontent l'Afrique du Sud en finale du Championnat des nations."
         },
         {
-          "title": "MotoGP : la moto de Marc Marquez prend feu",
-          "summary": "La moto de Marc Marquez s'est embrasée sur la grille de départ lors de son dernier week-end de course."
+          "title": "Ligue 1 : quintuplé historique de Sima avec Lens",
+          "summary": "Sima a inscrit cinq buts pour le RC Lens, le premier quintuplé en Ligue 1 depuis 2014."
         }
       ]
     },
@@ -83,12 +75,12 @@
       "category": "culture",
       "briefs": [
         {
-          "title": "Miss France 2027 : les portraits officiels dévoilés",
-          "summary": "Les portraits officiels des candidates à Miss France 2027 ont été publiés, ainsi que le test de culture générale du concours."
+          "title": "Mort de Mike Love, cofondateur des Beach Boys",
+          "summary": "Mike Love, chanteur et cofondateur des Beach Boys, est mort à l'âge de 85 ans."
         },
         {
-          "title": "Jamel Debbouze annonce son retour sur scène",
-          "summary": "L'humoriste a laissé entendre qu'il reviendrait sur scène « dans pas très longtemps »."
+          "title": "Miss France 2027 : les candidates dévoilées",
+          "summary": "Les portraits officiels des candidates à Miss France 2027 ont été publiés, ainsi que le test de culture générale du concours."
         }
       ]
     }
