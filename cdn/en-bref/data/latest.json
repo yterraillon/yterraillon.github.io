@@ -1,16 +1,16 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Violences autour du banquet du Canon français à Biarritz",
-          "summary": "Heurts en marge du banquet du Canon français : un policier hospitalisé, quatre gardes à vue, Laurent Nuñez condamne des « violences extrêmes » et la droite et le RN accusent l'extrême gauche."
+          "title": "Affaire libyenne : Nicolas Sarkozy condamné en appel à cinq ans de prison",
+          "summary": "L'ex-président a été condamné en appel à cinq ans de prison dans l'affaire du financement libyen, tout comme Hortefeux, Guéant et Woerth ont reçu des peines ; il se pourvoit en cassation."
         },
         {
-          "title": "Convention des jeunes RN perturbée à Paris",
-          "summary": "Des heurts ont fait plusieurs blessés et conduit à 12 interpellations ; Marine Le Pen demande aux jeunes RN de ne « jamais » se poser en « victimes »."
+          "title": "Présidentielle 2027 : la droite cherche un candidat unique",
+          "summary": "Gérard Larcher va réunir Attal, Lisnard, Philippe et Retailleau, tandis qu'un sondage donne Lisnard devant Philippe en cas de candidature unique de la droite et du centre."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "Législatives en Espagne : Pedro Sanchez dos au mur",
-          "summary": "Les Espagnols votent avec une participation de 45,75 % à la mi-journée, en hausse ; Pedro Sanchez est en difficulté face à l'alliance du Parti populaire et de l'extrême droite."
+          "title": "Espagne : Feijoo en passe de gouverner, la question de Vox posée",
+          "summary": "Après les législatives, Alberto Nuñez Feijoo (PP) doit devenir le nouvel homme fort du pays, mais une alliance avec Vox, partenaire jugé remuant, s'annonce difficile."
         },
         {
-          "title": "Référendum en Suisse sur la TVA",
-          "summary": "Les Suisses se prononcent sur une hausse de la TVA destinée à financer un treizième mois de retraite."
+          "title": "Ukraine : Zelensky restreint les informations sur les frappes russes",
+          "summary": "Le président ukrainien limite la diffusion d'informations sur l'impact des frappes russes, alors que la guerre provoque une hécatombe masculine dans les campagnes russes."
         }
       ]
     },
@@ -31,8 +31,12 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "Mobilisation du 1er décembre sans impact sur les transports",
-          "summary": "La SNCF et la RATP assurent que la mobilisation prévue le 1er décembre n'aura « pas d'impact » sur la circulation des transports."
+          "title": "Ce qui change au 1er décembre",
+          "summary": "Prime de Noël, hausse du prix du gaz et revalorisation du smic entrent en vigueur au 1er décembre, tandis que les tarifs des transports franciliens augmenteront encore en 2027."
+        },
+        {
+          "title": "Retraites : le coût d'un 13e mois de pension",
+          "summary": "Le débat s'ouvre sur le coût d'un 13e mois de pension en France, mesure sur le point d'entrer en vigueur en Suisse."
         }
       ]
     },
@@ -40,12 +44,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Affaire Boulin : le corps de l'ancien ministre exhumé",
-          "summary": "Le corps de l'ancien ministre Robert Boulin a été exhumé afin d'être autopsié, nouvelle étape dans cette affaire ancienne."
+          "title": "Rima Hassan condamnée pour apologie du terrorisme",
+          "summary": "L'eurodéputée LFI Rima Hassan a été condamnée à six mois de prison avec sursis pour apologie du terrorisme."
         },
         {
-          "title": "Procès d'Émilie König",
-          "summary": "Le procès d'Émilie König revient sur la façon dont elle est devenue une figure de l'organisation État islamique."
+          "title": "Fin du blocus de l'université Lyon-2",
+          "summary": "Une opération policière d'ampleur a mis fin à huit semaines d'occupation de l'université Lyon-2."
         }
       ]
     },
@@ -53,8 +57,12 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "GTA 6 : des joueurs s'acharnent sur les personnages féminins",
-          "summary": "Le comportement de certains joueurs de GTA 6 envers les personnages féminins interroge sur des « intentions malsaines »."
+          "title": "Le Giec menacé par un blocage politique",
+          "summary": "Un blocage politique fait peser une menace sur le Giec, au point que « l'existence même » de l'organisme scientifique sur le climat serait en jeu."
+        },
+        {
+          "title": "Séisme de magnitude 7,4 au large de l'Alaska",
+          "summary": "Un puissant séisme de magnitude 7,4 a frappé au large de l'Alaska, aux États-Unis."
         }
       ]
     },
@@ -62,12 +70,12 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "Rugby : finale France-Afrique du Sud",
-          "summary": "Les Bleus, avec le retour d'Antoine Dupont, affrontent l'Afrique du Sud en finale du Championnat des nations."
+          "title": "Rugby : les Bleus battent l'Afrique du Sud",
+          "summary": "Le XV de France s'est imposé face aux Springboks, victoire contestée par les fans sud-africains, mais Louis Bielle-Biarrey souffre d'une fracture du péroné."
         },
         {
-          "title": "Ligue 1 : quintuplé historique de Sima avec Lens",
-          "summary": "Sima a inscrit cinq buts pour le RC Lens, le premier quintuplé en Ligue 1 depuis 2014."
+          "title": "NBA : 40 points pour Victor Wembanyama",
+          "summary": "Le Français Victor Wembanyama a inscrit 40 points pour mener San Antonio à la victoire face à Boston."
         }
       ]
     },
@@ -75,12 +83,12 @@
       "category": "culture",
       "briefs": [
         {
-          "title": "Mort de Mike Love, cofondateur des Beach Boys",
-          "summary": "Mike Love, chanteur et cofondateur des Beach Boys, est mort à l'âge de 85 ans."
+          "title": "Miss France 2027 : les candidates dévoilées",
+          "summary": "Les portraits officiels des candidates à Miss France 2027 ont été dévoilés, ainsi que le test de culture générale du concours."
         },
         {
-          "title": "Miss France 2027 : les candidates dévoilées",
-          "summary": "Les portraits officiels des candidates à Miss France 2027 ont été publiés, ainsi que le test de culture générale du concours."
+          "title": "MC Solaar en concert avec Youssoupha",
+          "summary": "En concert avec Youssoupha, MC Solaar revendique un attachement poétique à la langue française."
         }
       ]
     }
