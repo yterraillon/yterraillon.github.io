@@ -1,16 +1,16 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Affaire libyenne : Nicolas Sarkozy condamné en appel à cinq ans de prison",
-          "summary": "L'ex-président a été condamné en appel à cinq ans de prison dans l'affaire du financement libyen, tout comme Hortefeux, Guéant et Woerth ont reçu des peines ; il se pourvoit en cassation."
+          "title": "Présidentielle 2027 : la droite et le centre dans l'impasse",
+          "summary": "Le dîner des candidats de la droite et du centre chez Gérard Larcher s'est soldé par un échec, tandis que l'équipe de campagne de Teddy Riner enregistre des départs en cascade."
         },
         {
-          "title": "Présidentielle 2027 : la droite cherche un candidat unique",
-          "summary": "Gérard Larcher va réunir Attal, Lisnard, Philippe et Retailleau, tandis qu'un sondage donne Lisnard devant Philippe en cas de candidature unique de la droite et du centre."
+          "title": "Accord entre LFI et les Écologistes",
+          "summary": "Les Écologistes soutiendront Jean-Luc Mélenchon après des concessions de LFI sur les législatives et l'Ukraine, un accord qui oppose Marine Tondelier à Yannick Jadot."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "Espagne : Feijoo en passe de gouverner, la question de Vox posée",
-          "summary": "Après les législatives, Alberto Nuñez Feijoo (PP) doit devenir le nouvel homme fort du pays, mais une alliance avec Vox, partenaire jugé remuant, s'annonce difficile."
+          "title": "Ukraine : frappes meurtrières sur Kiev",
+          "summary": "Au moins cinq personnes ont été tuées dans des frappes russes sur Kiev, alors que le chef de l'Otan Mark Rutte a averti la Russie : « Nous sommes plus puissants que vous »."
         },
         {
-          "title": "Ukraine : Zelensky restreint les informations sur les frappes russes",
-          "summary": "Le président ukrainien limite la diffusion d'informations sur l'impact des frappes russes, alors que la guerre provoque une hécatombe masculine dans les campagnes russes."
+          "title": "L'Estonie ferme sa frontière avec la Russie",
+          "summary": "Tallinn ferme sa frontière avec la Russie, une décision « pas prise sur un coup de tête » qui place la ville de Narva au cœur des tensions."
         }
       ]
     },
@@ -31,12 +31,12 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "Ce qui change au 1er décembre",
-          "summary": "Prime de Noël, hausse du prix du gaz et revalorisation du smic entrent en vigueur au 1er décembre, tandis que les tarifs des transports franciliens augmenteront encore en 2027."
+          "title": "Crédit immobilier à 4 %",
+          "summary": "La hausse des taux d'emprunt immobilier risque de priver certains ménages d'accès à la propriété et de gripper le marché."
         },
         {
-          "title": "Retraites : le coût d'un 13e mois de pension",
-          "summary": "Le débat s'ouvre sur le coût d'un 13e mois de pension en France, mesure sur le point d'entrer en vigueur en Suisse."
+          "title": "Les voitures électriques en tête des ventes",
+          "summary": "Pour la première fois en France, les ventes de voitures électriques dépassent celles de toutes les autres motorisations."
         }
       ]
     },
@@ -44,12 +44,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Rima Hassan condamnée pour apologie du terrorisme",
-          "summary": "L'eurodéputée LFI Rima Hassan a été condamnée à six mois de prison avec sursis pour apologie du terrorisme."
+          "title": "Robert Ménard condamné et fait appel",
+          "summary": "Le maire de Béziers a été condamné à 10.000 euros d'amende et un an d'inéligibilité pour avoir refusé de marier un Algérien sous OQTF ; il annonce faire appel."
         },
         {
-          "title": "Fin du blocus de l'université Lyon-2",
-          "summary": "Une opération policière d'ampleur a mis fin à huit semaines d'occupation de l'université Lyon-2."
+          "title": "Perquisition dans les bureaux de Nicolas Sarkozy",
+          "summary": "Les bureaux de l'ancien président ont été perquisitionnés dans le cadre de l'enquête sur l'attribution de la Coupe du monde 2022 au Qatar."
         }
       ]
     },
@@ -57,12 +57,12 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "Le Giec menacé par un blocage politique",
-          "summary": "Un blocage politique fait peser une menace sur le Giec, au point que « l'existence même » de l'organisme scientifique sur le climat serait en jeu."
+          "title": "L'IA s'installe dans le monde du travail",
+          "summary": "Salaires des spécialistes, déploiement à la Macif ou usage dans les services publics : l'intelligence artificielle transforme le quotidien professionnel."
         },
         {
-          "title": "Séisme de magnitude 7,4 au large de l'Alaska",
-          "summary": "Un puissant séisme de magnitude 7,4 a frappé au large de l'Alaska, aux États-Unis."
+          "title": "« Slopaganda », mot de l'année d'Oxford",
+          "summary": "Le dictionnaire d'Oxford a désigné « slopaganda » mot de l'année 2026, sur fond d'inquiétudes autour du coût croissant de la désinformation."
         }
       ]
     },
@@ -70,12 +70,8 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "Rugby : les Bleus battent l'Afrique du Sud",
-          "summary": "Le XV de France s'est imposé face aux Springboks, victoire contestée par les fans sud-africains, mais Louis Bielle-Biarrey souffre d'une fracture du péroné."
-        },
-        {
-          "title": "NBA : 40 points pour Victor Wembanyama",
-          "summary": "Le Français Victor Wembanyama a inscrit 40 points pour mener San Antonio à la victoire face à Boston."
+          "title": "Premier titre pour Léon Marchand",
+          "summary": "Aux Mondiaux de natation en petit bassin, Léon Marchand a décroché sa première médaille d'or, tandis que les États-Unis ont réalisé le doublé en relais."
         }
       ]
     },
@@ -84,11 +80,11 @@
       "briefs": [
         {
           "title": "Miss France 2027 : les candidates dévoilées",
-          "summary": "Les portraits officiels des candidates à Miss France 2027 ont été dévoilés, ainsi que le test de culture générale du concours."
+          "summary": "Les portraits officiels des candidates à Miss France 2027 ont été publiés, ainsi que le test de culture générale qu'elles ont passé."
         },
         {
-          "title": "MC Solaar en concert avec Youssoupha",
-          "summary": "En concert avec Youssoupha, MC Solaar revendique un attachement poétique à la langue française."
+          "title": "Nouveaux pandas à Beauval",
+          "summary": "Un nouveau couple de pandas arrivera au zoo de Beauval en janvier."
         }
       ]
     }
