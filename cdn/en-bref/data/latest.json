@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Présidentielle 2027 : la droite et le centre dans l'impasse",
-          "summary": "Le dîner des candidats de la droite et du centre chez Gérard Larcher s'est soldé par un échec, tandis que l'équipe de campagne de Teddy Riner enregistre des départs en cascade."
+          "title": "Présidentielle 2027 : le bloc central toujours divisé",
+          "summary": "Le doute gagne les soutiens d'Édouard Philippe tandis que Gabriel Attal poursuit sa route, sans rassemblement du bloc central ; Emmanuel Macron ne ferme pas la porte pour 2032."
         },
         {
-          "title": "Accord entre LFI et les Écologistes",
-          "summary": "Les Écologistes soutiendront Jean-Luc Mélenchon après des concessions de LFI sur les législatives et l'Ukraine, un accord qui oppose Marine Tondelier à Yannick Jadot."
+          "title": "Enquête après des écrits antisémites attribués à Bardella",
+          "summary": "Une enquête pour faux et usage de faux a été ouverte après une plainte visant Mediapart, qui avait attribué des écrits antisémites à Jordan Bardella."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "Ukraine : frappes meurtrières sur Kiev",
-          "summary": "Au moins cinq personnes ont été tuées dans des frappes russes sur Kiev, alors que le chef de l'Otan Mark Rutte a averti la Russie : « Nous sommes plus puissants que vous »."
+          "title": "Ukraine : nouvelles frappes russes meurtrières",
+          "summary": "Au moins huit morts à Kiev, où l'ambassade d'Allemagne a été ciblée par des drones, et six morts dans une frappe russe sur une gare routière."
         },
         {
-          "title": "L'Estonie ferme sa frontière avec la Russie",
-          "summary": "Tallinn ferme sa frontière avec la Russie, une décision « pas prise sur un coup de tête » qui place la ville de Narva au cœur des tensions."
+          "title": "Chili : les 14 sportifs français libérés",
+          "summary": "Accusés d'avoir détérioré un site archéologique sacré, les 14 Français poursuivis pour atteintes au patrimoine ont été présentés à la justice puis libérés."
         }
       ]
     },
@@ -31,12 +31,12 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "Crédit immobilier à 4 %",
-          "summary": "La hausse des taux d'emprunt immobilier risque de priver certains ménages d'accès à la propriété et de gripper le marché."
+          "title": "Warren Buffett est mort à 96 ans",
+          "summary": "Le milliardaire américain, légende de l'investissement, est décédé à 96 ans ; ses trois enfants n'hériteront pas de sa fortune."
         },
         {
-          "title": "Les voitures électriques en tête des ventes",
-          "summary": "Pour la première fois en France, les ventes de voitures électriques dépassent celles de toutes les autres motorisations."
+          "title": "L'UE étend sa taxe carbone à 400 produits",
+          "summary": "Boulons, vis ou radiateurs : l'Union européenne élargit sa taxe carbone aux frontières à 400 produits transformés."
         }
       ]
     },
@@ -44,12 +44,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Robert Ménard condamné et fait appel",
-          "summary": "Le maire de Béziers a été condamné à 10.000 euros d'amende et un an d'inéligibilité pour avoir refusé de marier un Algérien sous OQTF ; il annonce faire appel."
+          "title": "Disparition de Marion Wagon : un agriculteur visé",
+          "summary": "Les enquêteurs s'intéressent à la propriété d'un agriculteur au profil jugé troublant, désormais au cœur des investigations sur la disparition de Marion Wagon."
         },
         {
-          "title": "Perquisition dans les bureaux de Nicolas Sarkozy",
-          "summary": "Les bureaux de l'ancien président ont été perquisitionnés dans le cadre de l'enquête sur l'attribution de la Coupe du monde 2022 au Qatar."
+          "title": "La Bred touchée par une fuite de données",
+          "summary": "Victime d'une cyberattaque, la banque Bred a suspendu l'accès à son site internet et à son application."
         }
       ]
     },
@@ -57,12 +57,12 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "L'IA s'installe dans le monde du travail",
-          "summary": "Salaires des spécialistes, déploiement à la Macif ou usage dans les services publics : l'intelligence artificielle transforme le quotidien professionnel."
+          "title": "Mort d'Alain Carpentier, pionnier du cœur artificiel",
+          "summary": "Le chirurgien Alain Carpentier, figure de la chirurgie cardiaque et pionnier du cœur artificiel, est mort à l'âge de 93 ans."
         },
         {
-          "title": "« Slopaganda », mot de l'année d'Oxford",
-          "summary": "Le dictionnaire d'Oxford a désigné « slopaganda » mot de l'année 2026, sur fond d'inquiétudes autour du coût croissant de la désinformation."
+          "title": "OpenAI lance ses agents Dots en France",
+          "summary": "Les « super agents » Dots d'OpenAI, capables de réserver des voyages, faire des courses ou répondre aux mails à la place de l'utilisateur, arrivent en France."
         }
       ]
     },
@@ -70,8 +70,8 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "Premier titre pour Léon Marchand",
-          "summary": "Aux Mondiaux de natation en petit bassin, Léon Marchand a décroché sa première médaille d'or, tandis que les États-Unis ont réalisé le doublé en relais."
+          "title": "XV de France : Bielle-Biarrey absent quatre mois",
+          "summary": "Blessé contre l'Afrique du Sud, l'ailier Louis Bielle-Biarrey sera indisponible pendant quatre mois."
         }
       ]
     },
@@ -79,12 +79,12 @@
       "category": "culture",
       "briefs": [
         {
-          "title": "Miss France 2027 : les candidates dévoilées",
-          "summary": "Les portraits officiels des candidates à Miss France 2027 ont été publiés, ainsi que le test de culture générale qu'elles ont passé."
+          "title": "Schwarzenegger en Père Noël sur Prime Video",
+          "summary": "Arnold Schwarzenegger est à l'affiche de « L'homme à la hotte », film de Noël diffusé sur Prime Video."
         },
         {
-          "title": "Nouveaux pandas à Beauval",
-          "summary": "Un nouveau couple de pandas arrivera au zoo de Beauval en janvier."
+          "title": "Miss France 2027 : les portraits officiels dévoilés",
+          "summary": "Les portraits officiels des candidates à l'élection de Miss France 2027 ont été rendus publics."
         }
       ]
     }
