@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Présidentielle 2027 : le bloc central toujours divisé",
-          "summary": "Le doute gagne les soutiens d'Édouard Philippe tandis que Gabriel Attal poursuit sa route, sans rassemblement du bloc central ; Emmanuel Macron ne ferme pas la porte pour 2032."
+          "title": "Présidentielle 2027 : Marine Le Pen dévoile ses positions",
+          "summary": "Marine Le Pen veut supprimer le « principe de précaution », promet de revenir sur la reconnaissance de l'État de Palestine et assure n'avoir « jamais été socialiste »."
         },
         {
-          "title": "Enquête après des écrits antisémites attribués à Bardella",
-          "summary": "Une enquête pour faux et usage de faux a été ouverte après une plainte visant Mediapart, qui avait attribué des écrits antisémites à Jordan Bardella."
+          "title": "Lisnard séduit le Medef, Philippe étrille Macron",
+          "summary": "Le Medef se dit séduit par le programme de David Lisnard, Karim Bouamrane renonce, et Édouard Philippe qualifie le mandat de Macron de « plus raté de la Ve République »."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "Ukraine : nouvelles frappes russes meurtrières",
-          "summary": "Au moins huit morts à Kiev, où l'ambassade d'Allemagne a été ciblée par des drones, et six morts dans une frappe russe sur une gare routière."
+          "title": "Kiev frappée par des bombardements russes meurtriers",
+          "summary": "Au moins 28 personnes sont mortes dans des frappes russes sur Kiev, qui ont touché un centre commercial, l'Opéra national et l'ambassade allemande, tandis que Moscou met en garde la Pologne."
         },
         {
-          "title": "Chili : les 14 sportifs français libérés",
-          "summary": "Accusés d'avoir détérioré un site archéologique sacré, les 14 Français poursuivis pour atteintes au patrimoine ont été présentés à la justice puis libérés."
+          "title": "Espagne : la justice se rapproche de Pedro Sánchez",
+          "summary": "Après la victoire de la droite aux élections, la justice espagnole se rapproche encore du Premier ministre sortant Pedro Sánchez."
         }
       ]
     },
@@ -31,12 +31,12 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "Warren Buffett est mort à 96 ans",
-          "summary": "Le milliardaire américain, légende de l'investissement, est décédé à 96 ans ; ses trois enfants n'hériteront pas de sa fortune."
+          "title": "Air France-KLM devient Aravel Group",
+          "summary": "Le groupe aérien franco-néerlandais Air France-KLM change de nom et s'appellera désormais Aravel Group."
         },
         {
-          "title": "L'UE étend sa taxe carbone à 400 produits",
-          "summary": "Boulons, vis ou radiateurs : l'Union européenne élargit sa taxe carbone aux frontières à 400 produits transformés."
+          "title": "Christine Lagarde à la tête du Forum de Davos",
+          "summary": "La nomination de Christine Lagarde à la tête du Forum économique de Davos a donné lieu à une lutte d'influence pour ce poste très convoité."
         }
       ]
     },
@@ -44,12 +44,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Disparition de Marion Wagon : un agriculteur visé",
-          "summary": "Les enquêteurs s'intéressent à la propriété d'un agriculteur au profil jugé troublant, désormais au cœur des investigations sur la disparition de Marion Wagon."
+          "title": "Handicap : accès aux soins et allocations en question",
+          "summary": "Plus d'une personne handicapée sur quatre n'a pas pu accéder à des soins, avec de fortes disparités régionales, tandis que certaines vont perdre une allocation précieuse."
         },
         {
-          "title": "La Bred touchée par une fuite de données",
-          "summary": "Victime d'une cyberattaque, la banque Bred a suspendu l'accès à son site internet et à son application."
+          "title": "Attentat de Trappes : critiques et demandes des parties civiles",
+          "summary": "La présence du RN à l'hommage national suscite des critiques, et des parties civiles réclament une requalification de l'enquête sur le piégeage de l'appartement de Kevin Tessier."
         }
       ]
     },
@@ -57,12 +57,12 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "Mort d'Alain Carpentier, pionnier du cœur artificiel",
-          "summary": "Le chirurgien Alain Carpentier, figure de la chirurgie cardiaque et pionnier du cœur artificiel, est mort à l'âge de 93 ans."
+          "title": "2026, année la plus chaude jamais enregistrée en France",
+          "summary": "L'année 2026 sera la plus chaude jamais mesurée en France, selon les relevés climatiques."
         },
         {
-          "title": "OpenAI lance ses agents Dots en France",
-          "summary": "Les « super agents » Dots d'OpenAI, capables de réserver des voyages, faire des courses ou répondre aux mails à la place de l'utilisateur, arrivent en France."
+          "title": "Nvidia admet une contrebande de ses puces",
+          "summary": "Le patron de Nvidia, Jensen Huang, reconnaît à son « grand regret » que des puces du groupe font l'objet d'une contrebande vers l'étranger."
         }
       ]
     },
@@ -70,8 +70,12 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "XV de France : Bielle-Biarrey absent quatre mois",
-          "summary": "Blessé contre l'Afrique du Sud, l'ailier Louis Bielle-Biarrey sera indisponible pendant quatre mois."
+          "title": "Léon Marchand sacré avec un record du monde",
+          "summary": "Aux Mondiaux de natation en petit bassin, Léon Marchand a remporté l'or sur 200 m papillon, avec un nouveau record du monde."
+        },
+        {
+          "title": "Saluts nazis au Parc des Princes : le PSG porte plainte",
+          "summary": "Le Paris Saint-Germain va porter plainte contre X après des saluts nazis observés au Parc des Princes."
         }
       ]
     },
@@ -79,12 +83,12 @@
       "category": "culture",
       "briefs": [
         {
-          "title": "Schwarzenegger en Père Noël sur Prime Video",
-          "summary": "Arnold Schwarzenegger est à l'affiche de « L'homme à la hotte », film de Noël diffusé sur Prime Video."
+          "title": "Le Musée d'Orsay fête ses 40 ans",
+          "summary": "Le Musée d'Orsay célèbre son 40e anniversaire, l'occasion de revenir sur les grandes œuvres de l'art moderne qu'il abrite."
         },
         {
-          "title": "Miss France 2027 : les portraits officiels dévoilés",
-          "summary": "Les portraits officiels des candidates à l'élection de Miss France 2027 ont été rendus publics."
+          "title": "Le rappeur Oli ouvre son Musée Imaginaire au Grand Palais",
+          "summary": "Au Grand Palais, le rappeur Oli invite le public à découvrir son « Musée Imaginaire »."
         }
       ]
     }
