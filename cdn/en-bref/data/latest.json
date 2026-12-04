@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Présidentielle 2027 : Marine Le Pen dévoile ses positions",
-          "summary": "Marine Le Pen veut supprimer le « principe de précaution », promet de revenir sur la reconnaissance de l'État de Palestine et assure n'avoir « jamais été socialiste »."
+          "title": "Affaire Quentin Deranque : Raphaël Arnault sous pression",
+          "summary": "Après des révélations du Figaro sur ses messages postés après le lynchage de Quentin Deranque, la droite questionne le maintien du député LFI, dont une conférence à Nanterre a été interdite."
         },
         {
-          "title": "Lisnard séduit le Medef, Philippe étrille Macron",
-          "summary": "Le Medef se dit séduit par le programme de David Lisnard, Karim Bouamrane renonce, et Édouard Philippe qualifie le mandat de Macron de « plus raté de la Ve République »."
+          "title": "Jordan Bardella chahuté en Guadeloupe",
+          "summary": "Bousculé en Guadeloupe en marge d'un plateau télé, le candidat RN à la présidentielle 2027 envisage de porter plainte pour « agressions physiques et violences »."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "Kiev frappée par des bombardements russes meurtriers",
-          "summary": "Au moins 28 personnes sont mortes dans des frappes russes sur Kiev, qui ont touché un centre commercial, l'Opéra national et l'ambassade allemande, tandis que Moscou met en garde la Pologne."
+          "title": "Ukraine : Moscou furieux après un « faux » appel Macron-Burnham",
+          "summary": "L'Élysée dénonce le « faux grossier » d'une conversation entre Emmanuel Macron et Burnham, et Moscou ne veut désormais plus des Européens à la table des négociations."
         },
         {
-          "title": "Espagne : la justice se rapproche de Pedro Sánchez",
-          "summary": "Après la victoire de la droite aux élections, la justice espagnole se rapproche encore du Premier ministre sortant Pedro Sánchez."
+          "title": "Israël : Eisenkot rejette l'offre d'union de Netanyahou",
+          "summary": "Gadi Eisenkot refuse l'appel de Benyamin Netanyahou à former un gouvernement d'union, estimant qu'Israël doit le remplacer."
         }
       ]
     },
@@ -31,12 +31,12 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "Air France-KLM devient Aravel Group",
-          "summary": "Le groupe aérien franco-néerlandais Air France-KLM change de nom et s'appellera désormais Aravel Group."
+          "title": "Glucksmann veut taxer les revenus de l'IA",
+          "summary": "Raphaël Glucksmann propose de taxer les revenus de l'intelligence artificielle pour financer le « modèle social » français, dans le cadre de la présidentielle 2027."
         },
         {
-          "title": "Christine Lagarde à la tête du Forum de Davos",
-          "summary": "La nomination de Christine Lagarde à la tête du Forum économique de Davos a donné lieu à une lutte d'influence pour ce poste très convoité."
+          "title": "Paris Hilton se lance dans l'hôtellerie",
+          "summary": "L'héritière de la famille Hilton annonce ses futurs hôtels et fait son entrée dans le secteur hôtelier."
         }
       ]
     },
@@ -44,12 +44,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Handicap : accès aux soins et allocations en question",
-          "summary": "Plus d'une personne handicapée sur quatre n'a pas pu accéder à des soins, avec de fortes disparités régionales, tandis que certaines vont perdre une allocation précieuse."
+          "title": "Attentat de Trappes : les victimes s'adressent au RN",
+          "summary": "Lors de l'hommage national, les victimes de l'attentat de Trappes appellent au retrait du RN, tandis que la mère de Pengo Bossio Wangi refuse que la haine raciale devienne une réalité."
         },
         {
-          "title": "Attentat de Trappes : critiques et demandes des parties civiles",
-          "summary": "La présence du RN à l'hommage national suscite des critiques, et des parties civiles réclament une requalification de l'enquête sur le piégeage de l'appartement de Kevin Tessier."
+          "title": "Contrôles au faciès dénoncés dans l'académie de Créteil",
+          "summary": "Adolescents et enseignants de l'académie de Créteil dénoncent des contrôles au faciès et évoquent « la dure réalité des banlieues »."
         }
       ]
     },
@@ -57,12 +57,12 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "2026, année la plus chaude jamais enregistrée en France",
-          "summary": "L'année 2026 sera la plus chaude jamais mesurée en France, selon les relevés climatiques."
+          "title": "Tesla : conduite quasi autonome bientôt en Europe",
+          "summary": "Les propriétaires européens de Tesla pourront bientôt laisser leur voiture conduire presque toute seule."
         },
         {
-          "title": "Nvidia admet une contrebande de ses puces",
-          "summary": "Le patron de Nvidia, Jensen Huang, reconnaît à son « grand regret » que des puces du groupe font l'objet d'une contrebande vers l'étranger."
+          "title": "Spotify dévoile son Wrapped 2026",
+          "summary": "Le bilan musical annuel de Spotify est disponible et propose notamment aux utilisateurs de retrouver leur « jumeau musical »."
         }
       ]
     },
@@ -70,12 +70,12 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "Léon Marchand sacré avec un record du monde",
-          "summary": "Aux Mondiaux de natation en petit bassin, Léon Marchand a remporté l'or sur 200 m papillon, avec un nouveau record du monde."
+          "title": "Biathlon : Hedegart s'impose, Perrot et Michelon sur le podium",
+          "summary": "Au sprint d'Hochfilzen, Einar Hedegart a signé un succès « irréel », Eric Perrot a pris la 3e place et Océane Michelon est montée sur le podium, Lou Jeanmonnot, malade, terminant loin."
         },
         {
-          "title": "Saluts nazis au Parc des Princes : le PSG porte plainte",
-          "summary": "Le Paris Saint-Germain va porter plainte contre X après des saluts nazis observés au Parc des Princes."
+          "title": "Natation : le relais français en argent",
+          "summary": "Aux Mondiaux de natation en petit bassin, le relais tricolore décroche l'argent grâce à une performance énorme de Léon Marchand."
         }
       ]
     },
@@ -83,12 +83,12 @@
       "category": "culture",
       "briefs": [
         {
-          "title": "Le Musée d'Orsay fête ses 40 ans",
-          "summary": "Le Musée d'Orsay célèbre son 40e anniversaire, l'occasion de revenir sur les grandes œuvres de l'art moderne qu'il abrite."
+          "title": "Céline Dion annonce de nouveaux concerts",
+          "summary": "La chanteuse annonce de nouvelles dates de concert et se produira à Londres l'été prochain."
         },
         {
-          "title": "Le rappeur Oli ouvre son Musée Imaginaire au Grand Palais",
-          "summary": "Au Grand Palais, le rappeur Oli invite le public à découvrir son « Musée Imaginaire »."
+          "title": "Le Musée d'Orsay fête ses 40 ans",
+          "summary": "Le Musée d'Orsay célèbre son quarantième anniversaire, l'occasion de redécouvrir des œuvres majeures de l'art moderne."
         }
       ]
     }
