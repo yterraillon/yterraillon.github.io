@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Affaire Quentin Deranque : Raphaël Arnault sous pression",
-          "summary": "Après des révélations du Figaro sur ses messages postés après le lynchage de Quentin Deranque, la droite questionne le maintien du député LFI, dont une conférence à Nanterre a été interdite."
+          "title": "Présidentielle 2027 : Mélenchon et Glucksmann en meeting",
+          "summary": "Au Havre, Jean-Luc Mélenchon plaide pour le droit de vote à 16 ans et appelle LFI à élargir sa base, dans un match des meetings avec Raphaël Glucksmann pour s'imposer à gauche."
         },
         {
-          "title": "Jordan Bardella chahuté en Guadeloupe",
-          "summary": "Bousculé en Guadeloupe en marge d'un plateau télé, le candidat RN à la présidentielle 2027 envisage de porter plainte pour « agressions physiques et violences »."
+          "title": "Une élue PS de Clichy-la-Garenne agressée",
+          "summary": "Une élue d'opposition socialiste de Clichy-la-Garenne a été hospitalisée après avoir été agressée devant son domicile."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "Ukraine : Moscou furieux après un « faux » appel Macron-Burnham",
-          "summary": "L'Élysée dénonce le « faux grossier » d'une conversation entre Emmanuel Macron et Burnham, et Moscou ne veut désormais plus des Européens à la table des négociations."
+          "title": "Ukraine : l'UE dénonce des « crimes de guerre »",
+          "summary": "Après des frappes russes contre des civils, l'UE évoque des crimes de guerre et annonce de nouvelles sanctions, sur fond de vive tension entre l'Élysée et le Kremlin."
         },
         {
-          "title": "Israël : Eisenkot rejette l'offre d'union de Netanyahou",
-          "summary": "Gadi Eisenkot refuse l'appel de Benyamin Netanyahou à former un gouvernement d'union, estimant qu'Israël doit le remplacer."
+          "title": "Iran : un pilote de F-16 secouru selon Trump",
+          "summary": "Donald Trump affirme qu'un pilote de F-16 a été secouru dans le détroit d'Ormuz, dans le cadre de la guerre en Iran."
         }
       ]
     },
@@ -31,12 +31,12 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "Glucksmann veut taxer les revenus de l'IA",
-          "summary": "Raphaël Glucksmann propose de taxer les revenus de l'intelligence artificielle pour financer le « modèle social » français, dans le cadre de la présidentielle 2027."
+          "title": "Christine Lagarde prend la tête du Forum de Davos",
+          "summary": "Christine Lagarde devient la dirigeante du Forum économique de Davos, une nomination qui l'éloigne d'une éventuelle ambition élyséenne."
         },
         {
-          "title": "Paris Hilton se lance dans l'hôtellerie",
-          "summary": "L'héritière de la famille Hilton annonce ses futurs hôtels et fait son entrée dans le secteur hôtelier."
+          "title": "Le BHV Marais rouvre mais reste vide",
+          "summary": "Après un mois de fermeture, le grand magasin parisien a rouvert ses portes sans retrouver sa clientèle, tandis que les commerçants du centre de Marseille souffrent aussi."
         }
       ]
     },
@@ -44,12 +44,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Attentat de Trappes : les victimes s'adressent au RN",
-          "summary": "Lors de l'hommage national, les victimes de l'attentat de Trappes appellent au retrait du RN, tandis que la mère de Pengo Bossio Wangi refuse que la haine raciale devienne une réalité."
+          "title": "Banquet du Canon français sous haute sécurité à Vannes",
+          "summary": "Le rassemblement controversé, dans le viseur de LFI et de la gauche radicale, s'est soldé par trois gardes à vue et une trentaine de verbalisations."
         },
         {
-          "title": "Contrôles au faciès dénoncés dans l'académie de Créteil",
-          "summary": "Adolescents et enseignants de l'académie de Créteil dénoncent des contrôles au faciès et évoquent « la dure réalité des banlieues »."
+          "title": "Lyon : collision entre un tramway et une voiture",
+          "summary": "Un accident entre un tramway et une voiture a fait au moins dix blessés à Lyon, en pleine Fête des lumières."
         }
       ]
     },
@@ -57,12 +57,12 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "Tesla : conduite quasi autonome bientôt en Europe",
-          "summary": "Les propriétaires européens de Tesla pourront bientôt laisser leur voiture conduire presque toute seule."
+          "title": "Le cannabis « probablement cancérogène »",
+          "summary": "Un groupe de vingt experts internationaux conclut que fumer du cannabis est probablement cancérogène pour l'être humain."
         },
         {
-          "title": "Spotify dévoile son Wrapped 2026",
-          "summary": "Le bilan musical annuel de Spotify est disponible et propose notamment aux utilisateurs de retrouver leur « jumeau musical »."
+          "title": "Meta supprime 1,8 million de comptes de sextorsion",
+          "summary": "Meta a supprimé 1,8 million de comptes liés à des escroqueries à la sextorsion opérées depuis le Nigeria et la Côte d'Ivoire."
         }
       ]
     },
@@ -70,12 +70,12 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "Biathlon : Hedegart s'impose, Perrot et Michelon sur le podium",
-          "summary": "Au sprint d'Hochfilzen, Einar Hedegart a signé un succès « irréel », Eric Perrot a pris la 3e place et Océane Michelon est montée sur le podium, Lou Jeanmonnot, malade, terminant loin."
+          "title": "Mondiaux en petit bassin : Marchand et Grousset en or",
+          "summary": "Léon Marchand réalise un triplé avec notamment une démonstration sur le 400 m 4 nages, tandis que Maxime Grousset décroche aussi l'or."
         },
         {
-          "title": "Natation : le relais français en argent",
-          "summary": "Aux Mondiaux de natation en petit bassin, le relais tricolore décroche l'argent grâce à une performance énorme de Léon Marchand."
+          "title": "Biathlon : Julia Simon gagne à Hochfilzen",
+          "summary": "Julia Simon remporte la poursuite de Hochfilzen et Océane Michelon s'empare du dossard jaune de leader."
         }
       ]
     },
@@ -83,12 +83,12 @@
       "category": "culture",
       "briefs": [
         {
-          "title": "Céline Dion annonce de nouveaux concerts",
-          "summary": "La chanteuse annonce de nouvelles dates de concert et se produira à Londres l'été prochain."
+          "title": "Le Musée d'Orsay fête ses 40 ans",
+          "summary": "Le Musée d'Orsay célèbre ses quarante ans, l'occasion de revenir sur les œuvres majeures de l'art moderne qu'il abrite."
         },
         {
-          "title": "Le Musée d'Orsay fête ses 40 ans",
-          "summary": "Le Musée d'Orsay célèbre son quarantième anniversaire, l'occasion de redécouvrir des œuvres majeures de l'art moderne."
+          "title": "Laylow dévoile son album « Intense »",
+          "summary": "Le rappeur Laylow a présenté son nouvel album « Intense » lors d'une release party diffusée en direct sur Twitch."
         }
       ]
     }
