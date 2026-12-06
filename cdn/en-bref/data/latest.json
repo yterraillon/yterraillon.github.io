@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Présidentielle 2027 : Mélenchon et Glucksmann en meeting",
-          "summary": "Au Havre, Jean-Luc Mélenchon plaide pour le droit de vote à 16 ans et appelle LFI à élargir sa base, dans un match des meetings avec Raphaël Glucksmann pour s'imposer à gauche."
+          "title": "Présidentielle 2027 : Glucksmann lance sa campagne",
+          "summary": "Lors de son premier meeting à Paris, Raphaël Glucksmann a promis d'instaurer la proportionnelle sitôt élu, tandis que Pierre Moscovici appelle à « lui laisser sa chance » face à l'hypothèse Hollande."
         },
         {
-          "title": "Une élue PS de Clichy-la-Garenne agressée",
-          "summary": "Une élue d'opposition socialiste de Clichy-la-Garenne a été hospitalisée après avoir été agressée devant son domicile."
+          "title": "Affaire Deranque : le gouvernement demande la démission d'Arnault",
+          "summary": "Le porte-parole du gouvernement estime que le député LFI Raphaël Arnault doit démissionner après la révélation de ses messages consécutifs au lynchage de Quentin Deranque."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "Ukraine : l'UE dénonce des « crimes de guerre »",
-          "summary": "Après des frappes russes contre des civils, l'UE évoque des crimes de guerre et annonce de nouvelles sanctions, sur fond de vive tension entre l'Élysée et le Kremlin."
+          "title": "Le Pen et Maréchal en Italie pour s'allier avec Meloni",
+          "summary": "Marine Le Pen et Marion Maréchal se sont rendues en Italie pour sceller une « alliance » avec Giorgia Meloni, la première assurant ne prendre aucun risque face à son éventuelle inéligibilité."
         },
         {
-          "title": "Iran : un pilote de F-16 secouru selon Trump",
-          "summary": "Donald Trump affirme qu'un pilote de F-16 a été secouru dans le détroit d'Ormuz, dans le cadre de la guerre en Iran."
+          "title": "Texas : Nidal Hasan exécuté par un peloton",
+          "summary": "L'armée américaine a fusillé au Texas Nidal Hasan, auteur d'un attentat mortel contre des soldats, une exécution à laquelle ont assisté des journalistes."
         }
       ]
     },
@@ -31,12 +31,12 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "Christine Lagarde prend la tête du Forum de Davos",
-          "summary": "Christine Lagarde devient la dirigeante du Forum économique de Davos, une nomination qui l'éloigne d'une éventuelle ambition élyséenne."
+          "title": "L'automne noir des cavistes",
+          "summary": "Entre déconsommation et manifestations, les cavistes font état d'une baisse de 20 à 30 % de leur chiffre d'affaires cet automne."
         },
         {
-          "title": "Le BHV Marais rouvre mais reste vide",
-          "summary": "Après un mois de fermeture, le grand magasin parisien a rouvert ses portes sans retrouver sa clientèle, tandis que les commerçants du centre de Marseille souffrent aussi."
+          "title": "Des valises malmenées à Roissy",
+          "summary": "L'aéroport Roissy-Charles-de-Gaulle reconnaît un fonctionnement « pas acceptable » après des signalements de bagages malmenés."
         }
       ]
     },
@@ -44,12 +44,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Banquet du Canon français sous haute sécurité à Vannes",
-          "summary": "Le rassemblement controversé, dans le viseur de LFI et de la gauche radicale, s'est soldé par trois gardes à vue et une trentaine de verbalisations."
+          "title": "Paris rend hommage à Malik Oussekine",
+          "summary": "Paris rebaptise une avenue au nom de Malik Oussekine, l'étudiant tué par la police, en hommage à sa mémoire."
         },
         {
-          "title": "Lyon : collision entre un tramway et une voiture",
-          "summary": "Un accident entre un tramway et une voiture a fait au moins dix blessés à Lyon, en pleine Fête des lumières."
+          "title": "Incidents au marché de Noël d'Angers",
+          "summary": "Une manifestation au marché de Noël d'Angers a donné lieu à des clients bloqués, une intervention des CRS et des violences."
         }
       ]
     },
@@ -57,12 +57,12 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "Le cannabis « probablement cancérogène »",
-          "summary": "Un groupe de vingt experts internationaux conclut que fumer du cannabis est probablement cancérogène pour l'être humain."
+          "title": "L'IA peut-elle faire « s'effondrer » Internet ?",
+          "summary": "Un effondrement d'Internet causé par l'intelligence artificielle reste peu probable, mais l'alerte est prise au sérieux par les spécialistes."
         },
         {
-          "title": "Meta supprime 1,8 million de comptes de sextorsion",
-          "summary": "Meta a supprimé 1,8 million de comptes liés à des escroqueries à la sextorsion opérées depuis le Nigeria et la Côte d'Ivoire."
+          "title": "La mémoire des seniors s'améliore",
+          "summary": "Selon des travaux récents, la mémoire des seniors s'améliore de génération en génération."
         }
       ]
     },
@@ -70,12 +70,12 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "Mondiaux en petit bassin : Marchand et Grousset en or",
-          "summary": "Léon Marchand réalise un triplé avec notamment une démonstration sur le 400 m 4 nages, tandis que Maxime Grousset décroche aussi l'or."
+          "title": "Biathlon : les Françaises dominent le relais d'Hochfilzen",
+          "summary": "Même sans Jeanmonnot, les Françaises ont écrasé la concurrence au relais d'Hochfilzen, tandis que les hommes ont fini 5es malgré un Eric Perrot monumental."
         },
         {
-          "title": "Biathlon : Julia Simon gagne à Hochfilzen",
-          "summary": "Julia Simon remporte la poursuite de Hochfilzen et Océane Michelon s'empare du dossard jaune de leader."
+          "title": "Natation : bronze pour le relais 4x100 m 4 nages",
+          "summary": "Léon Marchand et Maxime Grousset ont offert le bronze au relais français du 4x100 m 4 nages, s'imposant comme un duo majeur."
         }
       ]
     },
@@ -83,12 +83,12 @@
       "category": "culture",
       "briefs": [
         {
-          "title": "Le Musée d'Orsay fête ses 40 ans",
-          "summary": "Le Musée d'Orsay célèbre ses quarante ans, l'occasion de revenir sur les œuvres majeures de l'art moderne qu'il abrite."
+          "title": "Golden Globes : nominations attendues lundi",
+          "summary": "Les nominations aux Golden Globes seront dévoilées lundi, avec notamment L'Odyssée, Wild Horse Nine et La Bola Negra en lice."
         },
         {
-          "title": "Laylow dévoile son album « Intense »",
-          "summary": "Le rappeur Laylow a présenté son nouvel album « Intense » lors d'une release party diffusée en direct sur Twitch."
+          "title": "« Les Loups Garous » cartonne à l'international",
+          "summary": "Le jeu français « Les Loups Garous » rencontre un succès à l'étranger qui attire l'attention des marchés internationaux."
         }
       ]
     }
