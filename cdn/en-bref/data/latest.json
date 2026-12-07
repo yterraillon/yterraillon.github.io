@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Présidentielle 2027 : Glucksmann lance sa campagne",
-          "summary": "Lors de son premier meeting à Paris, Raphaël Glucksmann a promis d'instaurer la proportionnelle sitôt élu, tandis que Pierre Moscovici appelle à « lui laisser sa chance » face à l'hypothèse Hollande."
+          "title": "Présidentielle 2027 : la gauche en campagne avant les fêtes",
+          "summary": "Raphaël Glucksmann tente de se relancer et de dissiper les doutes au PS, tandis que les Insoumis préparent un kit d'argumentaires pour politiser les repas de famille à Noël."
         },
         {
-          "title": "Affaire Deranque : le gouvernement demande la démission d'Arnault",
-          "summary": "Le porte-parole du gouvernement estime que le député LFI Raphaël Arnault doit démissionner après la révélation de ses messages consécutifs au lynchage de Quentin Deranque."
+          "title": "Robert Ménard fait appel de sa condamnation",
+          "summary": "Condamné pour avoir refusé de marier un Algérien sous OQTF, le maire de Béziers annonce faire appel, suscitant colère et inquiétude chez d'autres maires."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "Le Pen et Maréchal en Italie pour s'allier avec Meloni",
-          "summary": "Marine Le Pen et Marion Maréchal se sont rendues en Italie pour sceller une « alliance » avec Giorgia Meloni, la première assurant ne prendre aucun risque face à son éventuelle inéligibilité."
+          "title": "Ukraine : Zelensky juge la Russie affaiblie",
+          "summary": "Selon le président ukrainien, la position de la Russie n'a jamais été aussi faible depuis des années, alors que la guerre se poursuit."
         },
         {
-          "title": "Texas : Nidal Hasan exécuté par un peloton",
-          "summary": "L'armée américaine a fusillé au Texas Nidal Hasan, auteur d'un attentat mortel contre des soldats, une exécution à laquelle ont assisté des journalistes."
+          "title": "Vol MH370 : les recherches reprennent",
+          "summary": "Douze ans après la disparition mystérieuse de l'avion de Malaysia Airlines, les recherches pour retrouver l'appareil sont relancées."
         }
       ]
     },
@@ -31,12 +31,12 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "L'automne noir des cavistes",
-          "summary": "Entre déconsommation et manifestations, les cavistes font état d'une baisse de 20 à 30 % de leur chiffre d'affaires cet automne."
+          "title": "L'UE assouplit ses règles sur les fusions",
+          "summary": "Bruxelles allège l'encadrement des fusions d'entreprises dans le but de favoriser l'émergence de « champions mondiaux » européens."
         },
         {
-          "title": "Des valises malmenées à Roissy",
-          "summary": "L'aéroport Roissy-Charles-de-Gaulle reconnaît un fonctionnement « pas acceptable » après des signalements de bagages malmenés."
+          "title": "Les taux des crédits immobiliers grimpent encore",
+          "summary": "La hausse des taux des crédits immobiliers se poursuit et devrait continuer dans les prochains mois, pesant sur les emprunteurs."
         }
       ]
     },
@@ -44,12 +44,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Paris rend hommage à Malik Oussekine",
-          "summary": "Paris rebaptise une avenue au nom de Malik Oussekine, l'étudiant tué par la police, en hommage à sa mémoire."
+          "title": "Vincent Bolloré giflé au tribunal de Paris",
+          "summary": "L'homme d'affaires a été giflé par Michel Bosio dans l'enceinte du Palais de justice juste avant son procès dans l'affaire des « ports africains »."
         },
         {
-          "title": "Incidents au marché de Noël d'Angers",
-          "summary": "Une manifestation au marché de Noël d'Angers a donné lieu à des clients bloqués, une intervention des CRS et des violences."
+          "title": "Mort du tueur en série Francis Heaulme",
+          "summary": "Francis Heaulme est décédé en prison à 67 ans, la fille d'une victime présumée oubliée exprimant sa « colère »."
         }
       ]
     },
@@ -57,12 +57,12 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "L'IA peut-elle faire « s'effondrer » Internet ?",
-          "summary": "Un effondrement d'Internet causé par l'intelligence artificielle reste peu probable, mais l'alerte est prise au sérieux par les spécialistes."
+          "title": "Spectrum Super Heavy, la méga fusée européenne",
+          "summary": "Un projet de lanceur lourd européen baptisé Spectrum Super Heavy ambitionne de concurrencer SpaceX sur le marché spatial."
         },
         {
-          "title": "La mémoire des seniors s'améliore",
-          "summary": "Selon des travaux récents, la mémoire des seniors s'améliore de génération en génération."
+          "title": "Lycée et université : les annonces du gouvernement",
+          "summary": "Matignon a présenté ses mesures pour l'éducation, dont le contrôle continu au lycée et 60 000 places supplémentaires à l'université."
         }
       ]
     },
@@ -70,12 +70,12 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "Biathlon : les Françaises dominent le relais d'Hochfilzen",
-          "summary": "Même sans Jeanmonnot, les Françaises ont écrasé la concurrence au relais d'Hochfilzen, tandis que les hommes ont fini 5es malgré un Eric Perrot monumental."
+          "title": "OM-Nice : propos racistes d'un membre niçois",
+          "summary": "Un membre du club de Nice a tenu des propos racistes lors du match contre Marseille, provoquant l'indignation des deux clubs."
         },
         {
-          "title": "Natation : bronze pour le relais 4x100 m 4 nages",
-          "summary": "Léon Marchand et Maxime Grousset ont offert le bronze au relais français du 4x100 m 4 nages, s'imposant comme un duo majeur."
+          "title": "Projet d'enlèvement visant Kylian Mbappé",
+          "summary": "Six adolescents et jeunes hommes ont été arrêtés pour plusieurs projets d'enlèvement, dont un visant le footballeur Kylian Mbappé."
         }
       ]
     },
@@ -83,12 +83,12 @@
       "category": "culture",
       "briefs": [
         {
-          "title": "Golden Globes : nominations attendues lundi",
-          "summary": "Les nominations aux Golden Globes seront dévoilées lundi, avec notamment L'Odyssée, Wild Horse Nine et La Bola Negra en lice."
+          "title": "Notre-Dame : des vitraux contemporains contestés",
+          "summary": "Emmanuel Macron dévoile ce lundi six vitraux contemporains pour Notre-Dame de Paris, un projet loin de faire l'unanimité."
         },
         {
-          "title": "« Les Loups Garous » cartonne à l'international",
-          "summary": "Le jeu français « Les Loups Garous » rencontre un succès à l'étranger qui attire l'attention des marchés internationaux."
+          "title": "« Le père Noël est une ordure » revient en salles",
+          "summary": "Plus de quarante ans après sa sortie, la comédie culte fait son retour au cinéma à l'approche des fêtes."
         }
       ]
     }
