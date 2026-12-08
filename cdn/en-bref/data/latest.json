@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Présidentielle 2027 : la gauche en campagne avant les fêtes",
-          "summary": "Raphaël Glucksmann tente de se relancer et de dissiper les doutes au PS, tandis que les Insoumis préparent un kit d'argumentaires pour politiser les repas de famille à Noël."
+          "title": "Budget de la Sécu : premier 49.3 de Sébastien Lecornu",
+          "summary": "Le Premier ministre a engagé la responsabilité du gouvernement sur le budget de la Sécurité sociale, LFI et le PS annoncent le dépôt d'une motion de censure."
         },
         {
-          "title": "Robert Ménard fait appel de sa condamnation",
-          "summary": "Condamné pour avoir refusé de marier un Algérien sous OQTF, le maire de Béziers annonce faire appel, suscitant colère et inquiétude chez d'autres maires."
+          "title": "Présidentielle 2027 : David Lisnard en dynamique",
+          "summary": "Un nouveau sondage donne David Lisnard vainqueur au second tour face à Marine Le Pen, une « lisnardmania » qui gagne aussi le monde des affaires."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "Ukraine : Zelensky juge la Russie affaiblie",
-          "summary": "Selon le président ukrainien, la position de la Russie n'a jamais été aussi faible depuis des années, alors que la guerre se poursuit."
+          "title": "Ukraine : Kiev reprend l'avantage sur le front",
+          "summary": "L'Ukraine multiplie offensives et frappes en profondeur face à la Russie, tandis qu'une frappe russe fait trois morts et que Vladimir Poutine s'exprimera longuement jeudi."
         },
         {
-          "title": "Vol MH370 : les recherches reprennent",
-          "summary": "Douze ans après la disparition mystérieuse de l'avion de Malaysia Airlines, les recherches pour retrouver l'appareil sont relancées."
+          "title": "Allemagne : l'extrême droite à la tête de la Saxe-Anhalt",
+          "summary": "Le candidat d'extrême droite a été élu à la tête de la région de Saxe-Anhalt, une première dans le pays."
         }
       ]
     },
@@ -31,12 +31,12 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "L'UE assouplit ses règles sur les fusions",
-          "summary": "Bruxelles allège l'encadrement des fusions d'entreprises dans le but de favoriser l'émergence de « champions mondiaux » européens."
+          "title": "Nucléaire : Macron annonce de nouveaux réacteurs",
+          "summary": "Le président a dévoilé les sites, dont Chinon et Nogent-sur-Seine, de 8 réacteurs supplémentaires et annoncé le feu vert de la Commission européenne."
         },
         {
-          "title": "Les taux des crédits immobiliers grimpent encore",
-          "summary": "La hausse des taux des crédits immobiliers se poursuit et devrait continuer dans les prochains mois, pesant sur les emprunteurs."
+          "title": "Budget 2027 : retraites revalorisées",
+          "summary": "Toutes les retraites seront réindexées sur l'inflation, mais l'abattement fiscal des retraités sera légèrement plafonné."
         }
       ]
     },
@@ -44,12 +44,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Vincent Bolloré giflé au tribunal de Paris",
-          "summary": "L'homme d'affaires a été giflé par Michel Bosio dans l'enceinte du Palais de justice juste avant son procès dans l'affaire des « ports africains »."
+          "title": "Cannes : une femme âgée retrouvée morte sur son balcon",
+          "summary": "Claire, 76 ans, est morte sur son balcon où ses enfants la retenaient prisonnière ; son fils et sa fille ont été écroués."
         },
         {
-          "title": "Mort du tueur en série Francis Heaulme",
-          "summary": "Francis Heaulme est décédé en prison à 67 ans, la fille d'une victime présumée oubliée exprimant sa « colère »."
+          "title": "Neige et verglas attendus",
+          "summary": "Des chutes de neige sont prévues dès mardi soir en France, avec quatre départements placés en vigilance orange mercredi."
         }
       ]
     },
@@ -57,12 +57,12 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "Spectrum Super Heavy, la méga fusée européenne",
-          "summary": "Un projet de lanceur lourd européen baptisé Spectrum Super Heavy ambitionne de concurrencer SpaceX sur le marché spatial."
+          "title": "Nestlé visé par des pirates informatiques",
+          "summary": "Des pirates affirment avoir volé des données au groupe Nestlé et lui réclament une rançon de 80 millions de dollars."
         },
         {
-          "title": "Lycée et université : les annonces du gouvernement",
-          "summary": "Matignon a présenté ses mesures pour l'éducation, dont le contrôle continu au lycée et 60 000 places supplémentaires à l'université."
+          "title": "Explosion des contenus pédocriminels générés par IA",
+          "summary": "La Fondation pour l'enfance publie un rapport alarmant sur la forte hausse des contenus pédocriminels produits par intelligence artificielle."
         }
       ]
     },
@@ -70,12 +70,12 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "OM-Nice : propos racistes d'un membre niçois",
-          "summary": "Un membre du club de Nice a tenu des propos racistes lors du match contre Marseille, provoquant l'indignation des deux clubs."
+          "title": "Propos racistes au Vélodrome : deux Niçois condamnés",
+          "summary": "Deux supporters niçois, dont Patrick Vallauri, ont écopé de quatre mois de prison avec sursis pour des propos racistes lors d'OM-Nice."
         },
         {
-          "title": "Projet d'enlèvement visant Kylian Mbappé",
-          "summary": "Six adolescents et jeunes hommes ont été arrêtés pour plusieurs projets d'enlèvement, dont un visant le footballeur Kylian Mbappé."
+          "title": "Droits TV de la Ligue 1 : beIN Sports ou Disney+",
+          "summary": "La LFP doit trancher entre beIN Sports et Disney+ pour l'attribution des droits TV de la L1, une décision cruciale pour le football français."
         }
       ]
     },
@@ -83,12 +83,12 @@
       "category": "culture",
       "briefs": [
         {
-          "title": "Notre-Dame : des vitraux contemporains contestés",
-          "summary": "Emmanuel Macron dévoile ce lundi six vitraux contemporains pour Notre-Dame de Paris, un projet loin de faire l'unanimité."
+          "title": "Notre-Dame : six nouveaux vitraux controversés",
+          "summary": "Les six nouveaux vitraux contemporains de la cathédrale Notre-Dame de Paris, dont l'installation fait débat, ont été dévoilés."
         },
         {
-          "title": "« Le père Noël est une ordure » revient en salles",
-          "summary": "Plus de quarante ans après sa sortie, la comédie culte fait son retour au cinéma à l'approche des fêtes."
+          "title": "Miss France 2027 : les portraits dévoilés",
+          "summary": "Les portraits officiels des candidates à l'élection de Miss France 2027 ont enfin été rendus publics."
         }
       ]
     }
