@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Budget de la Sécu : premier 49.3 de Sébastien Lecornu",
-          "summary": "Le Premier ministre a engagé la responsabilité du gouvernement sur le budget de la Sécurité sociale, LFI et le PS annoncent le dépôt d'une motion de censure."
+          "title": "Présidentielle 2027 : le calendrier du scrutin pourrait changer",
+          "summary": "Emmanuel Macron demande à Laurent Nuñez de nouvelles consultations et le gouvernement ouvre la porte à une modification des dates de l'élection, tandis que David Lisnard engrange les ralliements."
         },
         {
-          "title": "Présidentielle 2027 : David Lisnard en dynamique",
-          "summary": "Un nouveau sondage donne David Lisnard vainqueur au second tour face à Marine Le Pen, une « lisnardmania » qui gagne aussi le monde des affaires."
+          "title": "Budget 2027 : Lecornu face aux motions de censure",
+          "summary": "Après le recours au 49.3 par Sébastien Lecornu, le RN a rédigé sa motion de censure ; le Premier ministre réunira son gouvernement vendredi avant le vote."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "Ukraine : Kiev reprend l'avantage sur le front",
-          "summary": "L'Ukraine multiplie offensives et frappes en profondeur face à la Russie, tandis qu'une frappe russe fait trois morts et que Vladimir Poutine s'exprimera longuement jeudi."
+          "title": "Ukraine : Moscou revendique des avancées",
+          "summary": "La Russie affirme que ses troupes progressent, Zelensky estime que les États-Unis ne veulent pas une victoire de Kiev, et les humanitaires français voient leurs convois visés."
         },
         {
-          "title": "Allemagne : l'extrême droite à la tête de la Saxe-Anhalt",
-          "summary": "Le candidat d'extrême droite a été élu à la tête de la région de Saxe-Anhalt, une première dans le pays."
+          "title": "Andrew Tate inculpé pour de nouvelles infractions",
+          "summary": "Au Royaume-Uni, l'influenceur masculiniste est inculpé pour de nouvelles infractions sexuelles présumées sur une mineure de 15 ans."
         }
       ]
     },
@@ -31,12 +31,12 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "Nucléaire : Macron annonce de nouveaux réacteurs",
-          "summary": "Le président a dévoilé les sites, dont Chinon et Nogent-sur-Seine, de 8 réacteurs supplémentaires et annoncé le feu vert de la Commission européenne."
+          "title": "600 000 retraités épargnés par l'impôt sur le revenu",
+          "summary": "Le gouvernement évite à 600 000 retraités d'entrer dans l'impôt sur le revenu, alors que les Français se disent prêts à se priver pour alléger leur facture d'électricité."
         },
         {
-          "title": "Budget 2027 : retraites revalorisées",
-          "summary": "Toutes les retraites seront réindexées sur l'inflation, mais l'abattement fiscal des retraités sera légèrement plafonné."
+          "title": "Droits TV : la Ligue 1 à 300 millions par an",
+          "summary": "Avec le retour probable de Canal+, la LFP pourrait avoir été prise à son propre piège, la Ligue 1 pesant 300 millions d'euros par an en droits TV."
         }
       ]
     },
@@ -44,12 +44,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Cannes : une femme âgée retrouvée morte sur son balcon",
-          "summary": "Claire, 76 ans, est morte sur son balcon où ses enfants la retenaient prisonnière ; son fils et sa fille ont été écroués."
+          "title": "Deux-Sèvres : un enfant à vélo tué par un conducteur endormi",
+          "summary": "Un enfant circulant à vélo est mort après avoir été percuté par un automobiliste qui s'était endormi au volant."
         },
         {
-          "title": "Neige et verglas attendus",
-          "summary": "Des chutes de neige sont prévues dès mardi soir en France, avec quatre départements placés en vigilance orange mercredi."
+          "title": "Mandat d'arrêt contre un gynécologue condamné",
+          "summary": "Un mandat d'arrêt a été lancé contre le gynécologue condamné lundi pour plusieurs agressions sexuelles."
         }
       ]
     },
@@ -57,12 +57,12 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "Nestlé visé par des pirates informatiques",
-          "summary": "Des pirates affirment avoir volé des données au groupe Nestlé et lui réclament une rançon de 80 millions de dollars."
+          "title": "IA : le patron de Microsoft alerte sur la perte de contrôle",
+          "summary": "Le dirigeant de Microsoft estime que la perte de contrôle humain sur l'intelligence artificielle est « un problème réel »."
         },
         {
-          "title": "Explosion des contenus pédocriminels générés par IA",
-          "summary": "La Fondation pour l'enfance publie un rapport alarmant sur la forte hausse des contenus pédocriminels produits par intelligence artificielle."
+          "title": "Arctique : la banquise se contracte",
+          "summary": "Un rapport alerte sur la contraction de la banquise et souligne que les terres arctiques n'ont jamais été aussi vertes."
         }
       ]
     },
@@ -70,12 +70,12 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "Propos racistes au Vélodrome : deux Niçois condamnés",
-          "summary": "Deux supporters niçois, dont Patrick Vallauri, ont écopé de quatre mois de prison avec sursis pour des propos racistes lors d'OM-Nice."
+          "title": "Aston Villa - PSG : Luis Enrique déçu mais pas inquiet",
+          "summary": "L'entraîneur parisien reconnaît que son équipe a commis « beaucoup d'erreurs » face à Aston Villa, sans se dire inquiet."
         },
         {
-          "title": "Droits TV de la Ligue 1 : beIN Sports ou Disney+",
-          "summary": "La LFP doit trancher entre beIN Sports et Disney+ pour l'attribution des droits TV de la L1, une décision cruciale pour le football français."
+          "title": "Salary cap : le Stade Toulousain de nouveau visé",
+          "summary": "Le Stade Toulousain et Antoine Dupont sont dans l'œil du cyclone pour de nouvelles irrégularités présumées au salary cap."
         }
       ]
     },
@@ -84,11 +84,11 @@
       "briefs": [
         {
           "title": "Notre-Dame : six nouveaux vitraux controversés",
-          "summary": "Les six nouveaux vitraux contemporains de la cathédrale Notre-Dame de Paris, dont l'installation fait débat, ont été dévoilés."
+          "summary": "Les six nouveaux vitraux de la cathédrale Notre-Dame de Paris suscitent la controverse."
         },
         {
-          "title": "Miss France 2027 : les portraits dévoilés",
-          "summary": "Les portraits officiels des candidates à l'élection de Miss France 2027 ont enfin été rendus publics."
+          "title": "Mort du photographe du fond d'écran de Windows XP",
+          "summary": "Charles O'Rear, auteur de la célèbre photo de la colline verte de Windows XP, est mort."
         }
       ]
     }
