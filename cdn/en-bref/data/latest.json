@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Présidentielle 2027 : le calendrier du scrutin pourrait changer",
-          "summary": "Emmanuel Macron demande à Laurent Nuñez de nouvelles consultations et le gouvernement ouvre la porte à une modification des dates de l'élection, tandis que David Lisnard engrange les ralliements."
+          "title": "Présidentielle 2027 : Mélenchon accusé d'antisémitisme",
+          "summary": "Épinglé par Mediapart pour des messages sur son compte Facebook, Jean-Luc Mélenchon plaide une « erreur », tandis que Marine Tondelier promet que les Écologistes seront « très exigeants »."
         },
         {
-          "title": "Budget 2027 : Lecornu face aux motions de censure",
-          "summary": "Après le recours au 49.3 par Sébastien Lecornu, le RN a rédigé sa motion de censure ; le Premier ministre réunira son gouvernement vendredi avant le vote."
+          "title": "Le Pen et Lisnard au cœur de la campagne",
+          "summary": "Marine Le Pen estime qu'un président doit parler français et non anglais, tandis que David Lisnard, qui veut comme elle supprimer les quotas HLM, est soupçonné de « double jeu » avec l'extrême droite."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "Ukraine : Moscou revendique des avancées",
-          "summary": "La Russie affirme que ses troupes progressent, Zelensky estime que les États-Unis ne veulent pas une victoire de Kiev, et les humanitaires français voient leurs convois visés."
+          "title": "Ukraine : Poutine sans date pour la fin de la guerre",
+          "summary": "Interrogé sur la fin du conflit, Vladimir Poutine ne donne pas de réponse, affirme que l'arsenal nucléaire russe dépasse celui de l'Otan réuni et se dit prêt à renouer avec la France."
         },
         {
-          "title": "Andrew Tate inculpé pour de nouvelles infractions",
-          "summary": "Au Royaume-Uni, l'influenceur masculiniste est inculpé pour de nouvelles infractions sexuelles présumées sur une mineure de 15 ans."
+          "title": "Russie : prison pour un journaliste de Novaïa Gazeta",
+          "summary": "Un journaliste du journal indépendant, connu pour ses enquêtes sur la corruption, a été condamné à cinq ans et dix mois de prison."
         }
       ]
     },
@@ -31,12 +31,12 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "600 000 retraités épargnés par l'impôt sur le revenu",
-          "summary": "Le gouvernement évite à 600 000 retraités d'entrer dans l'impôt sur le revenu, alors que les Français se disent prêts à se priver pour alléger leur facture d'électricité."
+          "title": "La France en zone à risque",
+          "summary": "Avec une croissance proche de zéro, à 0,2 %, et un déficit jugé incontrôlable, l'économie française inquiète, sur fond de recherche de recettes pour le budget 2027."
         },
         {
-          "title": "Droits TV : la Ligue 1 à 300 millions par an",
-          "summary": "Avec le retour probable de Canal+, la LFP pourrait avoir été prise à son propre piège, la Ligue 1 pesant 300 millions d'euros par an en droits TV."
+          "title": "Le prix du gaz augmente encore en janvier",
+          "summary": "Le prix de référence du gaz va de nouveau grimper en janvier, soit 12 euros de plus en moyenne sur la facture, alors que certains Français renoncent déjà à se chauffer."
         }
       ]
     },
@@ -44,12 +44,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Deux-Sèvres : un enfant à vélo tué par un conducteur endormi",
-          "summary": "Un enfant circulant à vélo est mort après avoir été percuté par un automobiliste qui s'était endormi au volant."
+          "title": "Ginette Kolinka est morte à 101 ans",
+          "summary": "La survivante d'Auschwitz-Birkenau, figure de la transmission de la mémoire de la Shoah, est décédée à l'âge de 101 ans."
         },
         {
-          "title": "Mandat d'arrêt contre un gynécologue condamné",
-          "summary": "Un mandat d'arrêt a été lancé contre le gynécologue condamné lundi pour plusieurs agressions sexuelles."
+          "title": "Violences sexuelles présumées dans des écoles parisiennes",
+          "summary": "Après des soupçons d'abus, toute l'équipe périscolaire de l'école Lamarck a été remplacée et un animateur de l'école Sarrette suspendu, suscitant l'inquiétude des parents."
         }
       ]
     },
@@ -57,12 +57,12 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "IA : le patron de Microsoft alerte sur la perte de contrôle",
-          "summary": "Le dirigeant de Microsoft estime que la perte de contrôle humain sur l'intelligence artificielle est « un problème réel »."
+          "title": "Macron : l'IA ouvre le « cinquième âge de la guerre »",
+          "summary": "Emmanuel Macron estime qu'avec l'intelligence artificielle, le monde entre dans une nouvelle ère des conflits armés."
         },
         {
-          "title": "Arctique : la banquise se contracte",
-          "summary": "Un rapport alerte sur la contraction de la banquise et souligne que les terres arctiques n'ont jamais été aussi vertes."
+          "title": "La Cnil met en demeure le ministère après le piratage du Fisc",
+          "summary": "Après le piratage de l'administration fiscale cet été, la Cnil exige que le ministère corrige ses « manquements » en matière de sécurité."
         }
       ]
     },
@@ -70,12 +70,12 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "Aston Villa - PSG : Luis Enrique déçu mais pas inquiet",
-          "summary": "L'entraîneur parisien reconnaît que son équipe a commis « beaucoup d'erreurs » face à Aston Villa, sans se dire inquiet."
+          "title": "Ligue des champions : doublé historique de Mbappé",
+          "summary": "Kylian Mbappé a marqué un doublé lors d'Arsenal - Real Madrid, tandis que Florian Thauvin a brillé pour Lens face à Bodö/Glimt."
         },
         {
-          "title": "Salary cap : le Stade Toulousain de nouveau visé",
-          "summary": "Le Stade Toulousain et Antoine Dupont sont dans l'œil du cyclone pour de nouvelles irrégularités présumées au salary cap."
+          "title": "Biathlon : Oeberg domine le sprint du Grand-Bornand",
+          "summary": "La Suédoise Oeberg a écrasé la concurrence lors du sprint dames au Grand-Bornand, où les Françaises sont passées à côté."
         }
       ]
     },
@@ -83,12 +83,12 @@
       "category": "culture",
       "briefs": [
         {
-          "title": "Notre-Dame : six nouveaux vitraux controversés",
-          "summary": "Les six nouveaux vitraux de la cathédrale Notre-Dame de Paris suscitent la controverse."
+          "title": "TF1 relance le rachat de M6",
+          "summary": "Le projet de rachat de M6 par TF1 revient sur la table, alors que le groupe belge Rossel finalise de son côté le rachat du quotidien Sud Ouest."
         },
         {
-          "title": "Mort du photographe du fond d'écran de Windows XP",
-          "summary": "Charles O'Rear, auteur de la célèbre photo de la colline verte de Windows XP, est mort."
+          "title": "Cannes supprime une aide à un festival LGBT",
+          "summary": "La CGT Spectacles dénonce la suppression par la ville de Cannes d'une aide accordée à un festival de cinéma LGBT."
         }
       ]
     }
