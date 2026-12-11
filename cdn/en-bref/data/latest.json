@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Présidentielle 2027 : Mélenchon accusé d'antisémitisme",
-          "summary": "Épinglé par Mediapart pour des messages sur son compte Facebook, Jean-Luc Mélenchon plaide une « erreur », tandis que Marine Tondelier promet que les Écologistes seront « très exigeants »."
+          "title": "Budget 2027 : nouveau 49.3 de Sébastien Lecornu",
+          "summary": "Après avoir échappé à deux motions de censure, le gouvernement de Sébastien Lecornu déclenche un nouveau 49.3 sur le budget de l'État et envisage d'alourdir la surtaxe sur les grandes entreprises."
         },
         {
-          "title": "Le Pen et Lisnard au cœur de la campagne",
-          "summary": "Marine Le Pen estime qu'un président doit parler français et non anglais, tandis que David Lisnard, qui veut comme elle supprimer les quotas HLM, est soupçonné de « double jeu » avec l'extrême droite."
+          "title": "Présidentielle 2027 : Lisnard au cœur de la campagne",
+          "summary": "David Lisnard est au coude-à-coude avec Mélenchon pour la deuxième place dans deux sondages, mais sa proposition sur les binationaux est dénoncée par Raphaël Glucksmann."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "Ukraine : Poutine sans date pour la fin de la guerre",
-          "summary": "Interrogé sur la fin du conflit, Vladimir Poutine ne donne pas de réponse, affirme que l'arsenal nucléaire russe dépasse celui de l'Otan réuni et se dit prêt à renouer avec la France."
+          "title": "Ukraine : la Russie multiplie les frappes meurtrières",
+          "summary": "Voiture piégée à Kiev tuant trois hauts gradés, frappe sur un bus dans le sud : les attaques russes ont fait au moins 29 morts, tandis que la France promeut son initiative SkyShield."
         },
         {
-          "title": "Russie : prison pour un journaliste de Novaïa Gazeta",
-          "summary": "Un journaliste du journal indépendant, connu pour ses enquêtes sur la corruption, a été condamné à cinq ans et dix mois de prison."
+          "title": "Israël : scènes de joie à Tel-Aviv après la chute de Netanyahou",
+          "summary": "Champagne et fumigènes : des manifestations de joie ont éclaté à Tel-Aviv après la chute de Benyamin Netanyahou."
         }
       ]
     },
@@ -31,12 +31,12 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "La France en zone à risque",
-          "summary": "Avec une croissance proche de zéro, à 0,2 %, et un déficit jugé incontrôlable, l'économie française inquiète, sur fond de recherche de recettes pour le budget 2027."
+          "title": "Le vapotage et les sachets de nicotine bientôt taxés dans l'UE",
+          "summary": "L'Union européenne s'apprête à taxer le vapotage et les sachets de nicotine dans l'ensemble de ses États membres."
         },
         {
-          "title": "Le prix du gaz augmente encore en janvier",
-          "summary": "Le prix de référence du gaz va de nouveau grimper en janvier, soit 12 euros de plus en moyenne sur la facture, alors que certains Français renoncent déjà à se chauffer."
+          "title": "Le canon Caesar séduit la Bulgarie",
+          "summary": "Avec une nouvelle commande de la Bulgarie, le canon Caesar de fabrication française poursuit son succès commercial en Europe."
         }
       ]
     },
@@ -44,12 +44,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Ginette Kolinka est morte à 101 ans",
-          "summary": "La survivante d'Auschwitz-Birkenau, figure de la transmission de la mémoire de la Shoah, est décédée à l'âge de 101 ans."
+          "title": "Grippe et Covid : la situation épidémique s'aggrave",
+          "summary": "Dix régions sur treize passent en situation épidémique de grippe, tandis que les cas liés au nouveau variant du Covid-19 « Perijove » augmentent en France."
         },
         {
-          "title": "Violences sexuelles présumées dans des écoles parisiennes",
-          "summary": "Après des soupçons d'abus, toute l'équipe périscolaire de l'école Lamarck a été remplacée et un animateur de l'école Sarrette suspendu, suscitant l'inquiétude des parents."
+          "title": "Nord : la maison de surveillants pénitentiaires incendiée",
+          "summary": "Après l'incendie criminel du domicile d'un couple d'agents pénitentiaires près de Lille par des hommes cagoulés, les syndicats réclament leur anonymisation."
         }
       ]
     },
@@ -57,12 +57,12 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "Macron : l'IA ouvre le « cinquième âge de la guerre »",
-          "summary": "Emmanuel Macron estime qu'avec l'intelligence artificielle, le monde entre dans une nouvelle ère des conflits armés."
+          "title": "Jouets dotés d'IA : faut-il leur faire confiance ?",
+          "summary": "Les jouets intégrant de l'intelligence artificielle se multiplient, soulevant des questions sur la confiance que les parents peuvent leur accorder."
         },
         {
-          "title": "La Cnil met en demeure le ministère après le piratage du Fisc",
-          "summary": "Après le piratage de l'administration fiscale cet été, la Cnil exige que le ministère corrige ses « manquements » en matière de sécurité."
+          "title": "L'ONF adapte la forêt de chênes la plus sèche de France",
+          "summary": "Face à la sécheresse, l'Office national des forêts tente d'adapter la forêt de chênes la plus sèche du pays, ce qui inquiète certains promeneurs."
         }
       ]
     },
@@ -70,12 +70,8 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "Ligue des champions : doublé historique de Mbappé",
-          "summary": "Kylian Mbappé a marqué un doublé lors d'Arsenal - Real Madrid, tandis que Florian Thauvin a brillé pour Lens face à Bodö/Glimt."
-        },
-        {
-          "title": "Biathlon : Oeberg domine le sprint du Grand-Bornand",
-          "summary": "La Suédoise Oeberg a écrasé la concurrence lors du sprint dames au Grand-Bornand, où les Françaises sont passées à côté."
+          "title": "Biathlon : pas de podium pour les Bleus sur le sprint",
+          "summary": "Fautifs au tir, Eric Perrot et les biathlètes français ont manqué le podium du sprint, remporté par le Suédois Samuelsson."
         }
       ]
     },
@@ -83,12 +79,12 @@
       "category": "culture",
       "briefs": [
         {
-          "title": "TF1 relance le rachat de M6",
-          "summary": "Le projet de rachat de M6 par TF1 revient sur la table, alors que le groupe belge Rossel finalise de son côté le rachat du quotidien Sud Ouest."
+          "title": "Léna Mahfouf à l'affiche de « Spider Island »",
+          "summary": "L'influenceuse Léna Mahfouf tente de lancer sa carrière d'actrice avec le film « Spider Island »."
         },
         {
-          "title": "Cannes supprime une aide à un festival LGBT",
-          "summary": "La CGT Spectacles dénonce la suppression par la ville de Cannes d'une aide accordée à un festival de cinéma LGBT."
+          "title": "Hugues Aufray reporte de nouveau un concert",
+          "summary": "Touché par le Covid au sein de son équipe, le chanteur Hugues Aufray a une nouvelle fois reporté l'un de ses concerts."
         }
       ]
     }
