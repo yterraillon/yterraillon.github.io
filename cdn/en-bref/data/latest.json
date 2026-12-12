@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Budget 2027 : nouveau 49.3 de Sébastien Lecornu",
-          "summary": "Après avoir échappé à deux motions de censure, le gouvernement de Sébastien Lecornu déclenche un nouveau 49.3 sur le budget de l'État et envisage d'alourdir la surtaxe sur les grandes entreprises."
+          "title": "Présidentielle 2027 : la campagne s'intensifie",
+          "summary": "Marine Le Pen dénonce la migration comorienne à Mayotte, Édouard Philippe fait campagne en Mayenne, tandis que David Lisnard grimpe sur Polymarket plus vite que dans les sondages."
         },
         {
-          "title": "Présidentielle 2027 : Lisnard au cœur de la campagne",
-          "summary": "David Lisnard est au coude-à-coude avec Mélenchon pour la deuxième place dans deux sondages, mais sa proposition sur les binationaux est dénoncée par Raphaël Glucksmann."
+          "title": "Emmanuel Macron en tournée aux Antilles",
+          "summary": "Le président de la République est arrivé en Guadeloupe, deuxième étape de sa tournée dans les Antilles."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "Ukraine : la Russie multiplie les frappes meurtrières",
-          "summary": "Voiture piégée à Kiev tuant trois hauts gradés, frappe sur un bus dans le sud : les attaques russes ont fait au moins 29 morts, tandis que la France promeut son initiative SkyShield."
+          "title": "Serbie : explosion meurtrière dans une usine d'armement",
+          "summary": "De violentes déflagrations dans l'usine d'explosifs Prva Iskra ont fait onze morts et 1.600 blessés, et la piste d'un sabotage n'est pas exclue."
         },
         {
-          "title": "Israël : scènes de joie à Tel-Aviv après la chute de Netanyahou",
-          "summary": "Champagne et fumigènes : des manifestations de joie ont éclaté à Tel-Aviv après la chute de Benyamin Netanyahou."
+          "title": "Belgique : démission du Premier ministre Bart De Wever",
+          "summary": "Le roi Philippe a accepté samedi la démission du Premier ministre belge Bart De Wever."
         }
       ]
     },
@@ -31,12 +31,12 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "Le vapotage et les sachets de nicotine bientôt taxés dans l'UE",
-          "summary": "L'Union européenne s'apprête à taxer le vapotage et les sachets de nicotine dans l'ensemble de ses États membres."
+          "title": "L'effondrement du bitcoin inquiète",
+          "summary": "La chute du bitcoin préoccupe les épargnants et frappe de plein fouet les affaires de Donald Trump."
         },
         {
-          "title": "Le canon Caesar séduit la Bulgarie",
-          "summary": "Avec une nouvelle commande de la Bulgarie, le canon Caesar de fabrication française poursuit son succès commercial en Europe."
+          "title": "Un Français remporte 157 millions à l'EuroMillions",
+          "summary": "Un joueur français a gagné 157.606.502 euros à l'EuroMillions, l'un des plus gros gains jamais remportés dans le pays."
         }
       ]
     },
@@ -44,12 +44,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Grippe et Covid : la situation épidémique s'aggrave",
-          "summary": "Dix régions sur treize passent en situation épidémique de grippe, tandis que les cas liés au nouveau variant du Covid-19 « Perijove » augmentent en France."
+          "title": "Nîmes : hommage à Valentin, tué au couteau",
+          "summary": "Un millier de personnes se sont rassemblées en mémoire de Valentin, tandis qu'un rassemblement non déclaré prévu dimanche dans le Gard a été interdit."
         },
         {
-          "title": "Nord : la maison de surveillants pénitentiaires incendiée",
-          "summary": "Après l'incendie criminel du domicile d'un couple d'agents pénitentiaires près de Lille par des hommes cagoulés, les syndicats réclament leur anonymisation."
+          "title": "Manifestations contre CNews",
+          "summary": "Des manifestations ont eu lieu dans plusieurs villes de France pour réclamer que la chaîne d'information en continu soit « débranchée »."
         }
       ]
     },
@@ -57,12 +57,12 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "Jouets dotés d'IA : faut-il leur faire confiance ?",
-          "summary": "Les jouets intégrant de l'intelligence artificielle se multiplient, soulevant des questions sur la confiance que les parents peuvent leur accorder."
+          "title": "Trump ordonne de traquer les failles face aux cyberattaques IA",
+          "summary": "Donald Trump donne 90 jours à l'État fédéral pour identifier ses vulnérabilités face aux cyberattaques menées à l'aide de l'intelligence artificielle."
         },
         {
-          "title": "L'ONF adapte la forêt de chênes la plus sèche de France",
-          "summary": "Face à la sécheresse, l'Office national des forêts tente d'adapter la forêt de chênes la plus sèche du pays, ce qui inquiète certains promeneurs."
+          "title": "L'IA s'invite dans les fêtes et la politique",
+          "summary": "Des Français confient leurs courses de Noël à un agent IA, tandis que la « slopaganda » mêle communication politique et manipulation en ligne."
         }
       ]
     },
@@ -70,8 +70,12 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "Biathlon : pas de podium pour les Bleus sur le sprint",
-          "summary": "Fautifs au tir, Eric Perrot et les biathlètes français ont manqué le podium du sprint, remporté par le Suédois Samuelsson."
+          "title": "Derby parisien PSG - Paris FC en Ligue 1",
+          "summary": "Le PSG reçoit le Paris FC dans un derby de haut de tableau, avec le retour de Marquinhos et Dembélé sur le banc."
+        },
+        {
+          "title": "Rugby : William Servat écarté du XV de France",
+          "summary": "William Servat a été renvoyé du staff des Bleus à quelques mois du Tournoi et de la Coupe du monde, pendant que Toulouse s'imposait face aux Lions en Champions Cup."
         }
       ]
     },
@@ -79,12 +83,12 @@
       "category": "culture",
       "briefs": [
         {
-          "title": "Léna Mahfouf à l'affiche de « Spider Island »",
-          "summary": "L'influenceuse Léna Mahfouf tente de lancer sa carrière d'actrice avec le film « Spider Island »."
+          "title": "Miss France 2027 : les candidates se dévoilent",
+          "summary": "Les portraits officiels des candidates ont été publiés et celles-ci seront privées de téléphone samedi soir pour éviter un nouveau scandale."
         },
         {
-          "title": "Hugues Aufray reporte de nouveau un concert",
-          "summary": "Touché par le Covid au sein de son équipe, le chanteur Hugues Aufray a une nouvelle fois reporté l'un de ses concerts."
+          "title": "Fin de « Groland »",
+          "summary": "L'émission satirique « Groland » s'arrête, laissant derrière elle des personnages cultes comme le président Salengro et Michael Kael."
         }
       ]
     }
