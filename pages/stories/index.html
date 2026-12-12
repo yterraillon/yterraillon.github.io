@@ -36,6 +36,8 @@
   }
   button:active { transform: translateY(3px); box-shadow: 0 2px 0 #0006; }
   button:disabled { opacity: .6; }
+  .lists-link { text-align: center; font-size: .85rem; color: var(--muted); text-decoration: none; margin-top: 6px; }
+  .lists-link:hover { text-decoration: underline; }
 </style>
 </head>
 <body>
@@ -45,6 +47,7 @@
   <div class="plus">+</div>
   <div class="card aventure"><div class="label">Aventure</div><div class="value" id="aventure">?</div></div>
   <button id="go" disabled>Chargement…</button>
+  <a class="lists-link" href="liste.html">Voir tous les personnages et aventures</a>
 </main>
 <script>
   const persoEl = document.getElementById('perso');

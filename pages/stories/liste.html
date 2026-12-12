@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personnages et aventures</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap">
+<style>
+  :root { --bg:#fff6e6; --ink:#2b2140; --muted:#7a6f8a; --line:#f0e2c8; --perso:#ff7a59; --aventure:#2fa89b; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100dvh; padding: 16px;
+    display: flex; justify-content: center;
+    font-family: "Fredoka", system-ui, sans-serif; background: var(--bg); color: var(--ink);
+  }
+  main { width: 100%; max-width: 480px; display: flex; flex-direction: column; gap: 14px; }
+  h1 { text-align: center; font-size: 1.6rem; margin: 8px 0; }
+  .card {
+    background: #fff; border-radius: 20px; padding: 18px 16px;
+    border-top: 8px solid var(--c); box-shadow: 0 4px 0 var(--line);
+  }
+  .perso { --c: var(--perso); }
+  .aventure { --c: var(--aventure); }
+  .label { font-size: .85rem; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: var(--c); text-align: center; }
+  .count { color: var(--muted); font-weight: 400; }
+  ul { list-style: none; margin: 10px 0 0; padding: 0; }
+  li { font-size: 1.15rem; padding: 8px 4px; border-bottom: 1px solid var(--line); }
+  li:last-child { border-bottom: 0; }
+  .back { text-align: center; font-size: .85rem; color: var(--muted); text-decoration: none; margin: 6px 0 16px; }
+  .back:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<main>
+  <h1>📖 Personnages et aventures</h1>
+  <div class="card perso">
+    <div class="label">Personnages <span class="count" id="perso-count"></span></div>
+    <ul id="perso-list"><li>Chargement…</li></ul>
+  </div>
+  <div class="card aventure">
+    <div class="label">Aventures <span class="count" id="aventure-count"></span></div>
+    <ul id="aventure-list"><li>Chargement…</li></ul>
+  </div>
+  <a class="back" href="./">← Retour au créateur d'aventures</a>
+</main>
+<script>
+  // Même format que la page principale : une ligne = un élément, lignes vides et "#..." ignorées
+  async function loadList(file) {
+    const txt = await (await fetch(file, { cache: 'no-cache' })).text();
+    return txt.split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('#'));
+  }
+
+  function render(id, items) {
+    const ul = document.getElementById(id + '-list');
+    ul.replaceChildren(...items.map(t => {
+      const li = document.createElement('li');
+      li.textContent = t;
+      return li;
+    }));
+    document.getElementById(id + '-count').textContent = '(' + items.length + ')';
+  }
+
+  Promise.all([loadList('personnages.txt'), loadList('aventures.txt')])
+    .then(([p, a]) => { render('perso', p); render('aventure', a); })
+    .catch(() => {
+      document.querySelectorAll('ul').forEach(ul => ul.innerHTML = '<li>Erreur de chargement</li>');
+    });
+</script>
+</body>
+</html>
