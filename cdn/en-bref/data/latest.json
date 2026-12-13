@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Présidentielle 2027 : la campagne s'intensifie",
-          "summary": "Marine Le Pen dénonce la migration comorienne à Mayotte, Édouard Philippe fait campagne en Mayenne, tandis que David Lisnard grimpe sur Polymarket plus vite que dans les sondages."
+          "title": "Marine Tondelier se retire au profit de Mélenchon",
+          "summary": "Marine Tondelier quitte la course à la présidentielle 2027 et soutient Jean-Luc Mélenchon, à qui elle demande des « mots très forts » contre l'antisémitisme."
         },
         {
-          "title": "Emmanuel Macron en tournée aux Antilles",
-          "summary": "Le président de la République est arrivé en Guadeloupe, deuxième étape de sa tournée dans les Antilles."
+          "title": "David Lisnard en meeting à Lyon",
+          "summary": "Seul à battre Le Pen au second tour selon un sondage, David Lisnard promet une « réorganisation profonde des pouvoirs publics » et juge une primaire de la droite de moins en moins probable."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "Serbie : explosion meurtrière dans une usine d'armement",
-          "summary": "De violentes déflagrations dans l'usine d'explosifs Prva Iskra ont fait onze morts et 1.600 blessés, et la piste d'un sabotage n'est pas exclue."
+          "title": "Explosion meurtrière d'une usine en Serbie",
+          "summary": "L'explosion de l'usine d'armement Prva Iskra près de Belgrade a fait 13 morts et 1 800 blessés ; trois jours de deuil national sont décrétés et des soupçons de sabotage émergent."
         },
         {
-          "title": "Belgique : démission du Premier ministre Bart De Wever",
-          "summary": "Le roi Philippe a accepté samedi la démission du Premier ministre belge Bart De Wever."
+          "title": "L'Ukraine au menu du G20 à Miami",
+          "summary": "La guerre en Ukraine devrait être abordée au G20 organisé par Donald Trump à Miami, où une possible trêve de Noël est saluée."
         }
       ]
     },
@@ -31,12 +31,12 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "L'effondrement du bitcoin inquiète",
-          "summary": "La chute du bitcoin préoccupe les épargnants et frappe de plein fouet les affaires de Donald Trump."
+          "title": "Le gouvernement belge chute sur le budget",
+          "summary": "Faute d'accord sur le budget, le gouvernement belge tombe, alors que la France est elle aussi pointée comme un mauvais élève budgétaire de la zone euro."
         },
         {
-          "title": "Un Français remporte 157 millions à l'EuroMillions",
-          "summary": "Un joueur français a gagné 157.606.502 euros à l'EuroMillions, l'un des plus gros gains jamais remportés dans le pays."
+          "title": "Les petits patrons face à la crise du carburant",
+          "summary": "Une crise du carburant qui s'installe dans la durée contraint les petites entreprises à s'adapter, certaines la décrivant comme « un coup de fusil dans la nuque »."
         }
       ]
     },
@@ -44,12 +44,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Nîmes : hommage à Valentin, tué au couteau",
-          "summary": "Un millier de personnes se sont rassemblées en mémoire de Valentin, tandis qu'un rassemblement non déclaré prévu dimanche dans le Gard a été interdit."
+          "title": "Shana Mendes élue Miss France 2027",
+          "summary": "Miss Nord-Pas-de-Calais, Shana Mendes, 19 ans, a été couronnée Miss France 2027, la région remportant encore le titre ; le détail des votes du public et du jury a été dévoilé."
         },
         {
-          "title": "Manifestations contre CNews",
-          "summary": "Des manifestations ont eu lieu dans plusieurs villes de France pour réclamer que la chaîne d'information en continu soit « débranchée »."
+          "title": "Pollution fécale sur la côte basque",
+          "summary": "Les eaux de la côte basque sont menacées par un « péril fécal » exposant les baigneurs à des conjonctivites et des infections génito-urinaires."
         }
       ]
     },
@@ -57,12 +57,8 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "Trump ordonne de traquer les failles face aux cyberattaques IA",
-          "summary": "Donald Trump donne 90 jours à l'État fédéral pour identifier ses vulnérabilités face aux cyberattaques menées à l'aide de l'intelligence artificielle."
-        },
-        {
-          "title": "L'IA s'invite dans les fêtes et la politique",
-          "summary": "Des Français confient leurs courses de Noël à un agent IA, tandis que la « slopaganda » mêle communication politique et manipulation en ligne."
+          "title": "Les tendances 2027 selon Pinterest",
+          "summary": "Plumes, haricots et fées figurent parmi les grandes tendances de l'année 2027 identifiées par la plateforme Pinterest."
         }
       ]
     },
@@ -70,12 +66,12 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "Derby parisien PSG - Paris FC en Ligue 1",
-          "summary": "Le PSG reçoit le Paris FC dans un derby de haut de tableau, avec le retour de Marquinhos et Dembélé sur le banc."
+          "title": "Le PSG enchaîne une 11e victoire",
+          "summary": "Le PSG a remporté sans forcer le derby face au Paris FC et signe sa onzième victoire consécutive en championnat."
         },
         {
-          "title": "Rugby : William Servat écarté du XV de France",
-          "summary": "William Servat a été renvoyé du staff des Bleus à quelques mois du Tournoi et de la Coupe du monde, pendant que Toulouse s'imposait face aux Lions en Champions Cup."
+          "title": "Polémique autour d'une affiche des Bleues",
+          "summary": "La FFF a retiré une affiche de l'équipe de France féminine pour la Coupe du monde 2027 après une représentation jugée polémique du Brésil."
         }
       ]
     },
@@ -83,12 +79,12 @@
       "category": "culture",
       "briefs": [
         {
-          "title": "Miss France 2027 : les candidates se dévoilent",
-          "summary": "Les portraits officiels des candidates ont été publiés et celles-ci seront privées de téléphone samedi soir pour éviter un nouveau scandale."
+          "title": "Décès de Lee Majors",
+          "summary": "L'acteur Lee Majors, célèbre pour la série « L'homme qui valait trois milliards », est décédé."
         },
         {
-          "title": "Fin de « Groland »",
-          "summary": "L'émission satirique « Groland » s'arrête, laissant derrière elle des personnages cultes comme le président Salengro et Michael Kael."
+          "title": "Shy'm fête ses 20 ans de carrière",
+          "summary": "La chanteuse Shy'm célèbre ses 20 ans de carrière et estime que son statut de femme de couleur aurait encore plus de résonance en 2026."
         }
       ]
     }
