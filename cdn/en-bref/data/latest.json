@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Marine Tondelier se retire au profit de Mélenchon",
-          "summary": "Marine Tondelier quitte la course à la présidentielle 2027 et soutient Jean-Luc Mélenchon, à qui elle demande des « mots très forts » contre l'antisémitisme."
+          "title": "Budget : le gouvernement Lecornu échappe à la censure",
+          "summary": "Le gouvernement de Sébastien Lecornu a survécu à quatre motions de censure, le volet « recettes » du budget est adopté et un nouveau 49.3 est enclenché pour les dépenses."
         },
         {
-          "title": "David Lisnard en meeting à Lyon",
-          "summary": "Seul à battre Le Pen au second tour selon un sondage, David Lisnard promet une « réorganisation profonde des pouvoirs publics » et juge une primaire de la droite de moins en moins probable."
+          "title": "Présidentielle 2027 : tensions à gauche, Lisnard en meeting à Lyon",
+          "summary": "Marine Tondelier met en garde Mélenchon sur l'antisémitisme, Jadot l'accuse de « naufrage », tandis que David Lisnard a tenu à Lyon un meeting présenté comme une démonstration de force."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "Explosion meurtrière d'une usine en Serbie",
-          "summary": "L'explosion de l'usine d'armement Prva Iskra près de Belgrade a fait 13 morts et 1 800 blessés ; trois jours de deuil national sont décrétés et des soupçons de sabotage émergent."
+          "title": "Un G20 crispé chez Trump à Miami",
+          "summary": "Donald Trump accueille le G20 à Miami dans un rejet du multilatéralisme, avec Poutine, l'IA et l'Iran parmi les dossiers sensibles ; Emmanuel Macron et Sergueï Lavrov sont arrivés."
         },
         {
-          "title": "L'Ukraine au menu du G20 à Miami",
-          "summary": "La guerre en Ukraine devrait être abordée au G20 organisé par Donald Trump à Miami, où une possible trêve de Noël est saluée."
+          "title": "Londres accuse Moscou d'une cyberattaque inédite",
+          "summary": "Le Royaume-Uni impute à la Russie une cyberattaque inédite contre son secteur énergétique, et son Premier ministre annonce une riposte « ferme »."
         }
       ]
     },
@@ -31,12 +31,12 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "Le gouvernement belge chute sur le budget",
-          "summary": "Faute d'accord sur le budget, le gouvernement belge tombe, alors que la France est elle aussi pointée comme un mauvais élève budgétaire de la zone euro."
+          "title": "Lisnard propose un contrat de travail unique",
+          "summary": "Le candidat à la présidentielle David Lisnard veut remplacer le CDD et le CDI par un contrat de travail unique, une proposition dont la faisabilité est examinée."
         },
         {
-          "title": "Les petits patrons face à la crise du carburant",
-          "summary": "Une crise du carburant qui s'installe dans la durée contraint les petites entreprises à s'adapter, certaines la décrivant comme « un coup de fusil dans la nuque »."
+          "title": "Palmarès des villes selon le « reste à vivre »",
+          "summary": "Un classement établit les villes où les Français disposent du plus d'argent une fois leurs dépenses contraintes payées à la fin du mois."
         }
       ]
     },
@@ -44,12 +44,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Shana Mendes élue Miss France 2027",
-          "summary": "Miss Nord-Pas-de-Calais, Shana Mendes, 19 ans, a été couronnée Miss France 2027, la région remportant encore le titre ; le détail des votes du public et du jury a été dévoilé."
+          "title": "Grève : lundi difficile dans les transports",
+          "summary": "Des lignes de RER et de trains sont fortement perturbées par une grève ce lundi."
         },
         {
-          "title": "Pollution fécale sur la côte basque",
-          "summary": "Les eaux de la côte basque sont menacées par un « péril fécal » exposant les baigneurs à des conjonctivites et des infections génito-urinaires."
+          "title": "Plusieurs condamnations de personnalités",
+          "summary": "Omar Sy est condamné à 1 000 euros d'amende pour outrage, Kevin Escoffier à deux ans avec sursis pour agressions sexuelles et le rappeur BORO700 à cinq mois avec sursis."
         }
       ]
     },
@@ -57,8 +57,12 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "Les tendances 2027 selon Pinterest",
-          "summary": "Plumes, haricots et fées figurent parmi les grandes tendances de l'année 2027 identifiées par la plateforme Pinterest."
+          "title": "Réseaux sociaux : feu vert de Bruxelles à une interdiction aux moins de 15 ans",
+          "summary": "La Commission européenne laisse la France libre d'interdire l'accès aux réseaux sociaux aux moins de 15 ans."
+        },
+        {
+          "title": "Pannes chez Meta et fuite de données chez Cerballiance",
+          "summary": "Des pannes géantes ont touché Facebook, WhatsApp et Instagram, tandis que le réseau de laboratoires Cerballiance signale une nouvelle fuite de données."
         }
       ]
     },
@@ -66,12 +70,12 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "Le PSG enchaîne une 11e victoire",
-          "summary": "Le PSG a remporté sans forcer le derby face au Paris FC et signe sa onzième victoire consécutive en championnat."
+          "title": "F1 : Frédéric Vasseur quitte Ferrari",
+          "summary": "Le Français Frédéric Vasseur quitte la direction de l'écurie Ferrari, un départ qui surprend."
         },
         {
-          "title": "Polémique autour d'une affiche des Bleues",
-          "summary": "La FFF a retiré une affiche de l'équipe de France féminine pour la Coupe du monde 2027 après une représentation jugée polémique du Brésil."
+          "title": "Ligue 1 : la sinistrose à Lyon après OL-OM",
+          "summary": "Après le match contre l'OM, Lyon est critiqué pour une attaque amorphe et des choix jugés douteux de son entraîneur Vicens."
         }
       ]
     },
@@ -79,12 +83,12 @@
       "category": "culture",
       "briefs": [
         {
-          "title": "Décès de Lee Majors",
-          "summary": "L'acteur Lee Majors, célèbre pour la série « L'homme qui valait trois milliards », est décédé."
+          "title": "Miss France 2027 : la cérémonie en images",
+          "summary": "L'élection de Miss France 2027 a livré une cérémonie aux tableaux spectaculaires et des tenues régionales très commentées."
         },
         {
-          "title": "Shy'm fête ses 20 ans de carrière",
-          "summary": "La chanteuse Shy'm célèbre ses 20 ans de carrière et estime que son statut de femme de couleur aurait encore plus de résonance en 2026."
+          "title": "Le prochain Astérix annoncé pour octobre 2027",
+          "summary": "Le prochain album des aventures du célèbre Gaulois sera publié le 28 octobre 2027."
         }
       ]
     }
