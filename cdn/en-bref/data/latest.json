@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Budget : le gouvernement Lecornu échappe à la censure",
-          "summary": "Le gouvernement de Sébastien Lecornu a survécu à quatre motions de censure, le volet « recettes » du budget est adopté et un nouveau 49.3 est enclenché pour les dépenses."
+          "title": "Présidentielle 2027 : Le Pen cible Lisnard",
+          "summary": "Marine Le Pen dénonce pour la première fois la « radicalité » de David Lisnard, dont la percée met en difficulté les héritiers d'Emmanuel Macron."
         },
         {
-          "title": "Présidentielle 2027 : tensions à gauche, Lisnard en meeting à Lyon",
-          "summary": "Marine Tondelier met en garde Mélenchon sur l'antisémitisme, Jadot l'accuse de « naufrage », tandis que David Lisnard a tenu à Lyon un meeting présenté comme une démonstration de force."
+          "title": "Hommage à Ginette Kolinka : polémique sur le RN",
+          "summary": "La famille de Ginette Kolinka s'oppose à la présence du RN à l'hommage national, mais le parti assure qu'il sera représenté ; les députés ont observé une minute de silence."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "Un G20 crispé chez Trump à Miami",
-          "summary": "Donald Trump accueille le G20 à Miami dans un rejet du multilatéralisme, avec Poutine, l'IA et l'Iran parmi les dossiers sensibles ; Emmanuel Macron et Sergueï Lavrov sont arrivés."
+          "title": "G20 à Miami : Trump appelle à négocier",
+          "summary": "Au sommet du G20 organisé à Mar-a-Lago, Donald Trump appelle Vladimir Poutine et Volodymyr Zelensky à s'asseoir et négocier, et critique certains de ses invités."
         },
         {
-          "title": "Londres accuse Moscou d'une cyberattaque inédite",
-          "summary": "Le Royaume-Uni impute à la Russie une cyberattaque inédite contre son secteur énergétique, et son Premier ministre annonce une riposte « ferme »."
+          "title": "Ukraine : échange de 500 prisonniers",
+          "summary": "Moscou annonce avoir échangé avec Kiev 500 prisonniers de guerre de chaque camp, tandis que l'ampleur réelle de la progression russe sur le front est interrogée."
         }
       ]
     },
@@ -31,12 +31,12 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "Lisnard propose un contrat de travail unique",
-          "summary": "Le candidat à la présidentielle David Lisnard veut remplacer le CDD et le CDI par un contrat de travail unique, une proposition dont la faisabilité est examinée."
+          "title": "Budget 2027 : ce qui change au 1er janvier",
+          "summary": "Impôts, retraites, mutuelle, donations : le budget 2027 pourrait modifier plusieurs aspects du quotidien des Français, avec certains impôts qui continueront de grimper."
         },
         {
-          "title": "Palmarès des villes selon le « reste à vivre »",
-          "summary": "Un classement établit les villes où les Français disposent du plus d'argent une fois leurs dépenses contraintes payées à la fin du mois."
+          "title": "Péages : le ministre recadre Vinci",
+          "summary": "Le ministre des Transports dénonce les tarifs « délirants » que souhaite appliquer Vinci sur les péages autoroutiers."
         }
       ]
     },
@@ -44,12 +44,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Grève : lundi difficile dans les transports",
-          "summary": "Des lignes de RER et de trains sont fortement perturbées par une grève ce lundi."
+          "title": "Plus de décès que de naissances",
+          "summary": "Pour la première fois depuis 1945, la France a enregistré plus de décès que de naissances, tandis que le nombre de divorces recule."
         },
         {
-          "title": "Plusieurs condamnations de personnalités",
-          "summary": "Omar Sy est condamné à 1 000 euros d'amende pour outrage, Kevin Escoffier à deux ans avec sursis pour agressions sexuelles et le rappeur BORO700 à cinq mois avec sursis."
+          "title": "Une surveillante de Fleury-Mérogis tuée",
+          "summary": "Une surveillante de la prison de Fleury-Mérogis a été tuée à coups de couteau ; son compagnon a été interpellé."
         }
       ]
     },
@@ -57,12 +57,12 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "Réseaux sociaux : feu vert de Bruxelles à une interdiction aux moins de 15 ans",
-          "summary": "La Commission européenne laisse la France libre d'interdire l'accès aux réseaux sociaux aux moins de 15 ans."
+          "title": "Des patients diagnostiqués par ChatGPT",
+          "summary": "De plus en plus de patients arrivent en consultation avec un diagnostic établi par ChatGPT, l'IA jouant au docteur avant le médecin."
         },
         {
-          "title": "Pannes chez Meta et fuite de données chez Cerballiance",
-          "summary": "Des pannes géantes ont touché Facebook, WhatsApp et Instagram, tandis que le réseau de laboratoires Cerballiance signale une nouvelle fuite de données."
+          "title": "Nouveaux billets en euros dévoilés",
+          "summary": "Les futurs billets en euros représenteront des oiseaux, des cours d'eau et des institutions, selon les visuels présentés."
         }
       ]
     },
@@ -70,12 +70,12 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "F1 : Frédéric Vasseur quitte Ferrari",
-          "summary": "Le Français Frédéric Vasseur quitte la direction de l'écurie Ferrari, un départ qui surprend."
+          "title": "Messi meilleur joueur de MLS pour la 3e fois",
+          "summary": "Lionel Messi est élu meilleur joueur de MLS pour la troisième année consécutive, une première historique dans le championnat nord-américain."
         },
         {
-          "title": "Ligue 1 : la sinistrose à Lyon après OL-OM",
-          "summary": "Après le match contre l'OM, Lyon est critiqué pour une attaque amorphe et des choix jugés douteux de son entraîneur Vicens."
+          "title": "Mercato : l'avenir de Rayan Cherki en question",
+          "summary": "PSG, Bayern, Real Madrid : plusieurs clubs sont évoqués pour relancer Rayan Cherki lors du mercato d'hiver."
         }
       ]
     },
@@ -83,12 +83,12 @@
       "category": "culture",
       "briefs": [
         {
-          "title": "Miss France 2027 : la cérémonie en images",
-          "summary": "L'élection de Miss France 2027 a livré une cérémonie aux tableaux spectaculaires et des tenues régionales très commentées."
+          "title": "Miss France 2027 : élection contestée",
+          "summary": "Après l'élection de Miss France 2027, des critiques dénoncent un concours « truqué » et relancent le débat sur la manière de le rendre plus équitable."
         },
         {
-          "title": "Le prochain Astérix annoncé pour octobre 2027",
-          "summary": "Le prochain album des aventures du célèbre Gaulois sera publié le 28 octobre 2027."
+          "title": "Les mots de l'année selon Le Robert",
+          "summary": "« Aura », « prompter » et « cagnard » figurent dans le top 10 des mots de 2026 établi par le dictionnaire Le Robert."
         }
       ]
     }
