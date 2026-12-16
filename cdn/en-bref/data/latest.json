@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Présidentielle 2027 : Le Pen cible Lisnard",
-          "summary": "Marine Le Pen dénonce pour la première fois la « radicalité » de David Lisnard, dont la percée met en difficulté les héritiers d'Emmanuel Macron."
+          "title": "Marine Le Pen devant la Cour de cassation",
+          "summary": "Étape judiciaire décisive pour la candidate du RN, qui mise sur une QPC et se dit prête à faire « campagne avec un boulet au pied » pour la présidentielle 2027."
         },
         {
-          "title": "Hommage à Ginette Kolinka : polémique sur le RN",
-          "summary": "La famille de Ginette Kolinka s'oppose à la présence du RN à l'hommage national, mais le parti assure qu'il sera représenté ; les députés ont observé une minute de silence."
+          "title": "Le budget de l'État adopté en nouvelle lecture",
+          "summary": "Après le rejet de deux motions de censure, l'Assemblée a adopté le budget, tandis que les sénateurs LR et centristes ont quitté l'hémicycle en dénonçant une « mascarade »."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "G20 à Miami : Trump appelle à négocier",
-          "summary": "Au sommet du G20 organisé à Mar-a-Lago, Donald Trump appelle Vladimir Poutine et Volodymyr Zelensky à s'asseoir et négocier, et critique certains de ses invités."
+          "title": "Nouvel échange de prisonniers en Ukraine",
+          "summary": "Un millier de prisonniers de guerre supplémentaires ont été échangés ce mercredi entre l'Ukraine et la Russie."
         },
         {
-          "title": "Ukraine : échange de 500 prisonniers",
-          "summary": "Moscou annonce avoir échangé avec Kiev 500 prisonniers de guerre de chaque camp, tandis que l'ampleur réelle de la progression russe sur le front est interrogée."
+          "title": "Allemagne : l'extrême droite contre les médias publics",
+          "summary": "Au pouvoir en Saxe-Anhalt, l'extrême droite a voté la résiliation des contrats du Land avec les médias publics."
         }
       ]
     },
@@ -31,12 +31,12 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "Budget 2027 : ce qui change au 1er janvier",
-          "summary": "Impôts, retraites, mutuelle, donations : le budget 2027 pourrait modifier plusieurs aspects du quotidien des Français, avec certains impôts qui continueront de grimper."
+          "title": "Baisse de la production agricole",
+          "summary": "La production de céréales et de pommes de terre est en nette baisse, ce qui devrait entraîner une hausse des prix."
         },
         {
-          "title": "Péages : le ministre recadre Vinci",
-          "summary": "Le ministre des Transports dénonce les tarifs « délirants » que souhaite appliquer Vinci sur les péages autoroutiers."
+          "title": "Ce que change le budget 2027",
+          "summary": "Impôts, retraites, mutuelle, donations : le budget 2027 pourrait modifier plusieurs aspects du quotidien des Français dès le 1er janvier, sur fond d'interrogations sur le prix du gaz."
         }
       ]
     },
@@ -44,12 +44,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Plus de décès que de naissances",
-          "summary": "Pour la première fois depuis 1945, la France a enregistré plus de décès que de naissances, tandis que le nombre de divorces recule."
+          "title": "Polémique autour de l'hommage à Ginette Kolinka",
+          "summary": "Emmanuel Macron appelle le RN à la « décence », le parti défendant sa présence aux Invalides contre l'avis de la famille, qui sera tout de même présente."
         },
         {
-          "title": "Une surveillante de Fleury-Mérogis tuée",
-          "summary": "Une surveillante de la prison de Fleury-Mérogis a été tuée à coups de couteau ; son compagnon a été interpellé."
+          "title": "Affaire Patrick Bruel : l'enquête relancée",
+          "summary": "La justice relance l'enquête sur une plainte pour viol visant le chanteur et datant de mai 2000."
         }
       ]
     },
@@ -57,12 +57,12 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "Des patients diagnostiqués par ChatGPT",
-          "summary": "De plus en plus de patients arrivent en consultation avec un diagnostic établi par ChatGPT, l'IA jouant au docteur avant le médecin."
+          "title": "Les futurs billets en euros dévoilés",
+          "summary": "Oiseaux, cours d'eau et institutions figureront sur la prochaine génération de billets en euros, dont les visuels ont été présentés."
         },
         {
-          "title": "Nouveaux billets en euros dévoilés",
-          "summary": "Les futurs billets en euros représenteront des oiseaux, des cours d'eau et des institutions, selon les visuels présentés."
+          "title": "Foodwatch alerte sur le saumon de Norvège",
+          "summary": "Poissons morts flottants, hémorragies aux yeux : l'ONG Foodwatch appelle à retirer le saumon de Norvège des menus de Noël."
         }
       ]
     },
@@ -70,12 +70,12 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "Messi meilleur joueur de MLS pour la 3e fois",
-          "summary": "Lionel Messi est élu meilleur joueur de MLS pour la troisième année consécutive, une première historique dans le championnat nord-américain."
+          "title": "Le PSG en finale face à Mamelodi Sundowns",
+          "summary": "Paris affronte le club sud-africain Mamelodi Sundowns en finale à 17 heures, avec un nouveau trophée en jeu."
         },
         {
-          "title": "Mercato : l'avenir de Rayan Cherki en question",
-          "summary": "PSG, Bayern, Real Madrid : plusieurs clubs sont évoqués pour relancer Rayan Cherki lors du mercato d'hiver."
+          "title": "L'arbitre Benoît Bastien mis à pied",
+          "summary": "Les arbitres français se disent « scandalisés » et sous le choc après la mise à pied de Benoît Bastien en Ligue 1."
         }
       ]
     },
@@ -83,12 +83,12 @@
       "category": "culture",
       "briefs": [
         {
-          "title": "Miss France 2027 : élection contestée",
-          "summary": "Après l'élection de Miss France 2027, des critiques dénoncent un concours « truqué » et relancent le débat sur la manière de le rendre plus équitable."
+          "title": "Taylor Sheridan, un empire télévisuel",
+          "summary": "De « Yellowstone » à « Frisco King », portrait du scénariste qui a bâti un empire à la télévision américaine."
         },
         {
-          "title": "Les mots de l'année selon Le Robert",
-          "summary": "« Aura », « prompter » et « cagnard » figurent dans le top 10 des mots de 2026 établi par le dictionnaire Le Robert."
+          "title": "« Avengers Doomsday » réservé aux fans",
+          "summary": "Le nouveau film Marvel « Avengers Doomsday » ne devrait séduire que les fans purs et durs de la saga."
         }
       ]
     }
