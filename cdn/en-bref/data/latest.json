@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Marine Le Pen devant la Cour de cassation",
-          "summary": "Étape judiciaire décisive pour la candidate du RN, qui mise sur une QPC et se dit prête à faire « campagne avec un boulet au pied » pour la présidentielle 2027."
+          "title": "Présidentielle 2027 : la gauche se remobilise face à Lisnard",
+          "summary": "Selon un sondage du Figaro, la gauche, tirée par Mélenchon et Glucksmann, se remobilise face à David Lisnard, qui veut « additionner pour gagner » du RN à la gauche."
         },
         {
-          "title": "Le budget de l'État adopté en nouvelle lecture",
-          "summary": "Après le rejet de deux motions de censure, l'Assemblée a adopté le budget, tandis que les sénateurs LR et centristes ont quitté l'hémicycle en dénonçant une « mascarade »."
+          "title": "Bayrou à nouveau relaxé en appel",
+          "summary": "Dans l'affaire des assistants d'eurodéputés du MoDem, François Bayrou a de nouveau été relaxé en appel et salue une « victoire judiciaire »."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "Nouvel échange de prisonniers en Ukraine",
-          "summary": "Un millier de prisonniers de guerre supplémentaires ont été échangés ce mercredi entre l'Ukraine et la Russie."
+          "title": "Trump bloque une loi sur le dossier Epstein",
+          "summary": "Donald Trump a mis son veto à une loi visant à instaurer la transparence sur le dossier Epstein."
         },
         {
-          "title": "Allemagne : l'extrême droite contre les médias publics",
-          "summary": "Au pouvoir en Saxe-Anhalt, l'extrême droite a voté la résiliation des contrats du Land avec les médias publics."
+          "title": "Ukraine : Moscou derrière une fausse conversation de Macron",
+          "summary": "Les Russes sont bien à l'origine de l'amplification d'une fausse conversation entre Emmanuel Macron et Andy Burnham, alors que la guerre en Ukraine se poursuit."
         }
       ]
     },
@@ -31,12 +31,8 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "Baisse de la production agricole",
-          "summary": "La production de céréales et de pommes de terre est en nette baisse, ce qui devrait entraîner une hausse des prix."
-        },
-        {
-          "title": "Ce que change le budget 2027",
-          "summary": "Impôts, retraites, mutuelle, donations : le budget 2027 pourrait modifier plusieurs aspects du quotidien des Français dès le 1er janvier, sur fond d'interrogations sur le prix du gaz."
+          "title": "Les futurs billets en euros dévoilés",
+          "summary": "Oiseaux, cours d'eau et institutions ornent les nouveaux billets européens, dont le design divise entre « abandon de la culture » et « grand souffle d'air frais »."
         }
       ]
     },
@@ -44,12 +40,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Polémique autour de l'hommage à Ginette Kolinka",
-          "summary": "Emmanuel Macron appelle le RN à la « décence », le parti défendant sa présence aux Invalides contre l'avis de la famille, qui sera tout de même présente."
+          "title": "Manifestations du 19 décembre : dispositif de sécurité massif",
+          "summary": "Laurent Nuñez annonce 70 000 forces de l'ordre mobilisées et pas de cortèges dans les centres-villes ; à Paris, le parcours République-Nation est interdit."
         },
         {
-          "title": "Affaire Patrick Bruel : l'enquête relancée",
-          "summary": "La justice relance l'enquête sur une plainte pour viol visant le chanteur et datant de mai 2000."
+          "title": "Hommage national à Ginette Kolinka",
+          "summary": "Emmanuel Macron et François Hollande ont assisté jeudi à l'hommage à la rescapée de la Shoah, que son petit-fils a boycotté en accusant le RN de lui « voler cet adieu »."
         }
       ]
     },
@@ -57,12 +53,8 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "Les futurs billets en euros dévoilés",
-          "summary": "Oiseaux, cours d'eau et institutions figureront sur la prochaine génération de billets en euros, dont les visuels ont été présentés."
-        },
-        {
-          "title": "Foodwatch alerte sur le saumon de Norvège",
-          "summary": "Poissons morts flottants, hémorragies aux yeux : l'ONG Foodwatch appelle à retirer le saumon de Norvège des menus de Noël."
+          "title": "Parcoursup ouvre, peut-être pour la dernière fois",
+          "summary": "La plateforme d'orientation post-bac ouvre ce jeudi avec plusieurs changements, et normalement pour la dernière fois."
         }
       ]
     },
@@ -70,12 +62,12 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "Le PSG en finale face à Mamelodi Sundowns",
-          "summary": "Paris affronte le club sud-africain Mamelodi Sundowns en finale à 17 heures, avec un nouveau trophée en jeu."
+          "title": "Deschamps dément une brouille avec Zidane",
+          "summary": "Le sélectionneur des Bleus qualifie de « pur fantasme » les rumeurs de brouille avec Zinédine Zidane et de refus d'hommage."
         },
         {
-          "title": "L'arbitre Benoît Bastien mis à pied",
-          "summary": "Les arbitres français se disent « scandalisés » et sous le choc après la mise à pied de Benoît Bastien en Ligue 1."
+          "title": "Tennis : Badosa défend Sabalenka face à Svitolina",
+          "summary": "Paula Badosa dénonce les « attaques inacceptables » d'Elina Svitolina sur la féminité de son amie Aryna Sabalenka."
         }
       ]
     },
@@ -83,12 +75,12 @@
       "category": "culture",
       "briefs": [
         {
-          "title": "Taylor Sheridan, un empire télévisuel",
-          "summary": "De « Yellowstone » à « Frisco King », portrait du scénariste qui a bâti un empire à la télévision américaine."
+          "title": "« Danse avec les stars » dévoile sa saison 16",
+          "summary": "Le casting de la saison 2027 se dévoile, avec Malika Benjelloun qui remplace Mel Charlot dans le jury."
         },
         {
-          "title": "« Avengers Doomsday » réservé aux fans",
-          "summary": "Le nouveau film Marvel « Avengers Doomsday » ne devrait séduire que les fans purs et durs de la saga."
+          "title": "Pierre Palmade revient sur son accident",
+          "summary": "L'humoriste, aujourd'hui en prison, évoque l'accident qui le hante : « À 23 ans, je faisais l'Olympia, à 55 ans je suis en prison »."
         }
       ]
     }
