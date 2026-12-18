@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Présidentielle 2027 : la gauche se remobilise face à Lisnard",
-          "summary": "Selon un sondage du Figaro, la gauche, tirée par Mélenchon et Glucksmann, se remobilise face à David Lisnard, qui veut « additionner pour gagner » du RN à la gauche."
+          "title": "Budget 2027 : Lecornu face aux dernières motions de censure",
+          "summary": "Le gouvernement Lecornu affronte quatre ultimes motions de censure, alors que l'adoption définitive des textes budgétaires est en passe d'être entérinée."
         },
         {
-          "title": "Bayrou à nouveau relaxé en appel",
-          "summary": "Dans l'affaire des assistants d'eurodéputés du MoDem, François Bayrou a de nouveau été relaxé en appel et salue une « victoire judiciaire »."
+          "title": "Présidentielle 2027 : Lisnard au cœur des débats à droite",
+          "summary": "Marine Le Pen mène une offensive contre David Lisnard, qui retourne ses vieux tweets déterrés par le RN, tandis que Marion Maréchal dit partager « beaucoup de points communs » avec lui."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "Trump bloque une loi sur le dossier Epstein",
-          "summary": "Donald Trump a mis son veto à une loi visant à instaurer la transparence sur le dossier Epstein."
+          "title": "Ukraine : Kiev avance vers l'UE, le pont de Crimée frappé",
+          "summary": "L'Ukraine franchit une nouvelle étape vers son intégration à l'UE, tandis que le pont de Crimée est de nouveau touché et que l'Estonie alerte sur une possible attaque russe contre l'Otan."
         },
         {
-          "title": "Ukraine : Moscou derrière une fausse conversation de Macron",
-          "summary": "Les Russes sont bien à l'origine de l'amplification d'une fausse conversation entre Emmanuel Macron et Andy Burnham, alors que la guerre en Ukraine se poursuit."
+          "title": "Attentat de la rue Copernic : le Canada refuse l'extradition",
+          "summary": "Le Canada refuse à nouveau de livrer Hassan Diab à la France dans le dossier de l'attentat de la rue Copernic."
         }
       ]
     },
@@ -31,8 +31,12 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "Les futurs billets en euros dévoilés",
-          "summary": "Oiseaux, cours d'eau et institutions ornent les nouveaux billets européens, dont le design divise entre « abandon de la culture » et « grand souffle d'air frais »."
+          "title": "Déficit à 5 % : un objectif atteignable mais risqué",
+          "summary": "Le Haut Conseil des finances publiques juge la cible de déficit du budget 2027 atteignable, tout en relevant « des risques » ; Emmanuel Moulin appelle à rééquilibrer un ajustement fondé sur les impôts."
+        },
+        {
+          "title": "Amazon se lance seul dans les produits frais",
+          "summary": "Rompant avec Monoprix, Amazon se lance seul dans la livraison de produits frais."
         }
       ]
     },
@@ -40,12 +44,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Manifestations du 19 décembre : dispositif de sécurité massif",
-          "summary": "Laurent Nuñez annonce 70 000 forces de l'ordre mobilisées et pas de cortèges dans les centres-villes ; à Paris, le parcours République-Nation est interdit."
+          "title": "Manifestations du 19 décembre sous haute surveillance",
+          "summary": "Emmanuel Macron réunit un conseil de défense avant la mobilisation du 19 décembre, Laurent Nuñez promettant d'être « intraitable » face aux casseurs."
         },
         {
-          "title": "Hommage national à Ginette Kolinka",
-          "summary": "Emmanuel Macron et François Hollande ont assisté jeudi à l'hommage à la rescapée de la Shoah, que son petit-fils a boycotté en accusant le RN de lui « voler cet adieu »."
+          "title": "Crépol : la circonstance aggravante de racisme retenue",
+          "summary": "Dans l'affaire du meurtre de Thomas à Crépol, la justice retient la circonstance aggravante de racisme contre « la race blanche »."
         }
       ]
     },
@@ -53,8 +57,12 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "Parcoursup ouvre, peut-être pour la dernière fois",
-          "summary": "La plateforme d'orientation post-bac ouvre ce jeudi avec plusieurs changements, et normalement pour la dernière fois."
+          "title": "Les futurs billets en euros dévoilés",
+          "summary": "Oiseaux, cours d'eau et institutions figureront sur les futurs billets en euros, dont les visuels ont été présentés."
+        },
+        {
+          "title": "Tempête Diane attendue ce week-end",
+          "summary": "Orages, pluie et rafales sont attendus ce week-end avec la tempête Diane, alors que la question d'un Noël sous la neige reste ouverte."
         }
       ]
     },
@@ -62,12 +70,12 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "Deschamps dément une brouille avec Zidane",
-          "summary": "Le sélectionneur des Bleus qualifie de « pur fantasme » les rumeurs de brouille avec Zinédine Zidane et de refus d'hommage."
+          "title": "L'OM condamné au huis clos toute la saison",
+          "summary": "Sanctionné par l'UEFA après les incidents contre Sofia en Ligue Europa, l'OM devra jouer à huis clos au Vélodrome et a déposé un recours devant le TAS."
         },
         {
-          "title": "Tennis : Badosa défend Sabalenka face à Svitolina",
-          "summary": "Paula Badosa dénonce les « attaques inacceptables » d'Elina Svitolina sur la féminité de son amie Aryna Sabalenka."
+          "title": "Joey Mawson condamné à de la prison",
+          "summary": "Le pilote Joey Mawson est condamné à trois ans et demi de prison pour agression sexuelle sur l'infirmière de Michael Schumacher."
         }
       ]
     },
@@ -75,12 +83,12 @@
       "category": "culture",
       "briefs": [
         {
-          "title": "« Danse avec les stars » dévoile sa saison 16",
-          "summary": "Le casting de la saison 2027 se dévoile, avec Malika Benjelloun qui remplace Mel Charlot dans le jury."
+          "title": "Mort du chanteur William Sheller",
+          "summary": "Le chanteur et compositeur William Sheller est mort à l'âge de 80 ans."
         },
         {
-          "title": "Pierre Palmade revient sur son accident",
-          "summary": "L'humoriste, aujourd'hui en prison, évoque l'accident qui le hante : « À 23 ans, je faisais l'Olympia, à 55 ans je suis en prison »."
+          "title": "Hommage national à Ginette Kolinka",
+          "summary": "Emmanuel Macron, François Hollande et de nombreuses personnalités ont rendu hommage jeudi à Ginette Kolinka, qui a marqué des générations d'élèves par son témoignage."
         }
       ]
     }
