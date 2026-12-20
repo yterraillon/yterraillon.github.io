@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Présidentielle 2027 : David Lisnard au centre du jeu à droite",
-          "summary": "David Lisnard répond aux critiques de François Bayrou sur l'extrême droite, tandis qu'un rapprochement avec Bruno Retailleau est attendu après la trêve de Noël."
+          "title": "Présidentielle 2027 : les dates bientôt fixées",
+          "summary": "Laurent Nuñez affirme que la décision sur les dates de l'élection sera prise dans les jours qui viennent, alors qu'un sondage place Mélenchon et Lisnard au coude-à-coude derrière Le Pen."
         },
         {
-          "title": "Le patrimoine d'Emmanuel Macron dévoilé",
-          "summary": "Le chef de l'État a déclaré près de 975.000 euros de revenus durant son second mandat, avec notamment une maison estimée à 2,3 millions d'euros et des assurances-vie."
+          "title": "Matthieu Pigasse renonce à sa candidature",
+          "summary": "Matthieu Pigasse abandonne sa candidature à la présidentielle et appelle à une coalition derrière Jean-Luc Mélenchon, tandis qu'Édouard Philippe est en difficulté dans les sondages."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "L'AfD à l'épreuve du pouvoir en Saxe-Anhalt",
-          "summary": "Après l'élection d'Ulrich Siegmund en Saxe-Anhalt, l'AfD doit gouverner sur l'immigration, l'audiovisuel public et l'aide à l'Ukraine."
+          "title": "Yémen : des bastions résistent aux Houthis",
+          "summary": "Au Yémen, les derniers bastions qui résistent à la puissante armée des rebelles houthis tiennent encore face à leur avancée."
         },
         {
-          "title": "Disparition de Luka en Allemagne",
-          "summary": "Plus de 750 personnes recherchent l'étudiant alsacien disparu à Kehl, tandis que sa famille dénonce d'« énormes loupés » dans l'enquête et se dit délaissée."
+          "title": "Crans-Montana : la question du coût de l'incendie",
+          "summary": "En Suisse, la question se pose de savoir qui va payer le coût jugé « vertigineux » du drame provoqué par l'incendie de Crans-Montana."
         }
       ]
     },
@@ -31,12 +31,12 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "Budget 2027 : de lourdes hausses d'impôts",
-          "summary": "Le marathon budgétaire s'achève sur d'importantes hausses d'impôts pour 2027, qualifiées d'« assommoir fiscal », avec l'ouverture d'une cellule pour les « repentis fiscaux » au 1er janvier."
+          "title": "Budget 2027 : lourdes hausses d'impôts",
+          "summary": "Le budget 2027, adopté au terme d'un marathon budgétaire, prévoit de fortes hausses d'impôts, et Bercy n'exclut pas de nouvelles économies dès le début de l'année."
         },
         {
-          "title": "Les futurs billets en euros dévoilés",
-          "summary": "Oiseaux, cours d'eau et institutions figureront sur la nouvelle génération de billets en euros, dont les visuels ont été présentés."
+          "title": "Les commerçants pénalisés par les manifestations",
+          "summary": "Les commerçants ont perdu 40 % de chiffre d'affaires samedi par rapport à l'an dernier en raison des manifestations, tandis que la CRS 8 a été déployée à Paris."
         }
       ]
     },
@@ -44,12 +44,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Journée de mobilisation sociale du 19 décembre",
-          "summary": "Des tensions ont éclaté à Paris, Marseille, Bordeaux et ailleurs, alors que le ministère de l'Intérieur comptait 3.600 manifestants avant 14 heures, dont 600 à Paris."
+          "title": "Projet terroriste visant le siège de LFI",
+          "summary": "Deux jeunes de 17 et 18 ans ont été mis en examen pour un projet terroriste ciblant des personnalités politiques, des médias et le siège de LFI."
         },
         {
-          "title": "Tempête Diane attendue ce week-end",
-          "summary": "Orages, pluie et fortes rafales sont annoncés avec le passage de la tempête Diane, tandis qu'un séisme de magnitude 4 a été ressenti près de Pau."
+          "title": "Fusillade mortelle près d'une école à Lille",
+          "summary": "Le maire de Lille exprime sa colère après une fusillade qui a fait deux morts près d'une école : « Combien de morts faudra-t-il encore ? »."
         }
       ]
     },
@@ -57,12 +57,12 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "De fausses pubs de jouets générées par IA",
-          "summary": "À l'approche de Noël, des publicités de jouets créées par intelligence artificielle trompent les consommateurs, un phénomène qui inquiète aussi les magiciens."
+          "title": "Les futurs billets en euros dévoilés",
+          "summary": "Les futurs billets en euros mettront en avant des oiseaux, des cours d'eau et des institutions, selon les premiers visuels présentés."
         },
         {
-          "title": "Anna's Archive a cessé de fonctionner",
-          "summary": "Le plus gros site de téléchargement illégal de livres, Anna's Archive, n'est plus en service."
+          "title": "Hausse du taux d'alcool du champagne",
+          "summary": "L'augmentation du taux d'alcool du champagne soulève des interrogations sur ses causes et sur la nécessité de s'en inquiéter."
         }
       ]
     },
@@ -70,8 +70,12 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "Pogacar met la pression sur Seixas",
-          "summary": "Le champion cycliste Tadej Pogacar a promis « un bon accueil » au jeune Seixas, « s'il se comporte comme un bon garçon », une déclaration qui fait réagir."
+          "title": "Coupe de France : l'OL passe, le Paris FC éliminé",
+          "summary": "Lyon s'est qualifié aux tirs au but, Marseille et Rennes se sont imposés largement, Sochaux a réalisé un exploit et le Paris FC a été éliminé."
+        },
+        {
+          "title": "Euro féminin : France-Allemagne en finale",
+          "summary": "Après une demi-finale remarquable, les Bleues affrontent l'Allemagne en finale de l'Euro, à une marche du titre."
         }
       ]
     },
@@ -79,12 +83,12 @@
       "category": "culture",
       "briefs": [
         {
-          "title": "« Dunesday » : les cinémas espèrent un week-end record",
-          "summary": "Les salles se sont préparées à un week-end de sorties qui pourrait dépasser le phénomène « Barbenheimer » en fréquentation."
+          "title": "Hommage à Ginette Kolinka",
+          "summary": "Emmanuel Macron, François Hollande, Laurent Ruquier ou encore Sébastien Chenu ont assisté jeudi à l'hommage rendu à Ginette Kolinka."
         },
         {
-          "title": "Hommage à Ginette Kolinka",
-          "summary": "Emmanuel Macron, François Hollande et de nombreuses personnalités ont assisté jeudi à l'hommage rendu à la rescapée de la Shoah Ginette Kolinka."
+          "title": "La réécriture des classiques en débat",
+          "summary": "Au théâtre et à l'opéra, des œuvres classiques sont modifiées, de Mahomet escamoté chez Beaumarchais à Carmen sauvée de la mort, relançant le débat sur la réécriture."
         }
       ]
     }
