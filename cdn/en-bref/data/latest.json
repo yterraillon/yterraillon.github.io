@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Présidentielle 2027 : les dates bientôt fixées",
-          "summary": "Laurent Nuñez affirme que la décision sur les dates de l'élection sera prise dans les jours qui viennent, alors qu'un sondage place Mélenchon et Lisnard au coude-à-coude derrière Le Pen."
+          "title": "Attentat déjoué contre LFI",
+          "summary": "Deux jeunes projetaient un attentat, notamment contre LFI, avec de la ricine ; des personnalités du RN étaient aussi visées, et Raphaël Glucksmann a condamné ce projet."
         },
         {
-          "title": "Matthieu Pigasse renonce à sa candidature",
-          "summary": "Matthieu Pigasse abandonne sa candidature à la présidentielle et appelle à une coalition derrière Jean-Luc Mélenchon, tandis qu'Édouard Philippe est en difficulté dans les sondages."
+          "title": "Présidentielle 2027 : Lisnard et Mélenchon au coude-à-coude",
+          "summary": "Selon un nouveau sondage, David Lisnard et Jean-Luc Mélenchon se disputent la deuxième place derrière Marine Le Pen, et le président de l'UDI n'exclut pas de soutenir Lisnard."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "Yémen : des bastions résistent aux Houthis",
-          "summary": "Au Yémen, les derniers bastions qui résistent à la puissante armée des rebelles houthis tiennent encore face à leur avancée."
+          "title": "Jean-Noël Barrot brièvement entré à Gaza",
+          "summary": "Le chef de la diplomatie française est entré brièvement à Gaza, une première pour un ministre des Affaires étrangères."
         },
         {
-          "title": "Crans-Montana : la question du coût de l'incendie",
-          "summary": "En Suisse, la question se pose de savoir qui va payer le coût jugé « vertigineux » du drame provoqué par l'incendie de Crans-Montana."
+          "title": "Guerre en Ukraine : l'ombre de Moscou en Europe",
+          "summary": "La Russie est soupçonnée derrière une explosion en Serbie, tandis que des « saboteurs » ont été arrêtés en Pologne."
         }
       ]
     },
@@ -31,12 +31,12 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "Budget 2027 : lourdes hausses d'impôts",
-          "summary": "Le budget 2027, adopté au terme d'un marathon budgétaire, prévoit de fortes hausses d'impôts, et Bercy n'exclut pas de nouvelles économies dès le début de l'année."
+          "title": "Vague de cyberattaques contre les enseignes",
+          "summary": "Après E. Leclerc, des données de clients d'IKEA et de Fnac-Darty ont été exposées, tandis que Bercy et la Banque de France alertent sur l'exposition du secteur financier."
         },
         {
-          "title": "Les commerçants pénalisés par les manifestations",
-          "summary": "Les commerçants ont perdu 40 % de chiffre d'affaires samedi par rapport à l'an dernier en raison des manifestations, tandis que la CRS 8 a été déployée à Paris."
+          "title": "Automobile : pas de compromis européen",
+          "summary": "L'UE n'a pas trouvé d'accord pour soutenir son industrie automobile face à la concurrence chinoise, sur fond de débat autour d'un « Made in Europe » élargi au Japon ou à la Corée du Sud."
         }
       ]
     },
@@ -44,12 +44,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Projet terroriste visant le siège de LFI",
-          "summary": "Deux jeunes de 17 et 18 ans ont été mis en examen pour un projet terroriste ciblant des personnalités politiques, des médias et le siège de LFI."
+          "title": "Trafic d'armes hors norme à Strasbourg",
+          "summary": "Un armurier strasbourgeois et ses deux fils sont au cœur d'un trafic portant sur 1130 armes et deux tonnes de munitions, avec douze interpellations."
         },
         {
-          "title": "Fusillade mortelle près d'une école à Lille",
-          "summary": "Le maire de Lille exprime sa colère après une fusillade qui a fait deux morts près d'une école : « Combien de morts faudra-t-il encore ? »."
+          "title": "La BCE conseille de garder du liquide chez soi",
+          "summary": "Face au risque de cyberattaques bancaires, la Banque centrale européenne recommande aux Européens de conserver une petite réserve d'argent liquide à domicile."
         }
       ]
     },
@@ -57,12 +57,12 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "Les futurs billets en euros dévoilés",
-          "summary": "Les futurs billets en euros mettront en avant des oiseaux, des cours d'eau et des institutions, selon les premiers visuels présentés."
+          "title": "Ce que l'on sait du coronavirus MERS",
+          "summary": "Mortalité, symptômes et cas signalés en Chine : point sur les connaissances concernant le coronavirus MERS."
         },
         {
-          "title": "Hausse du taux d'alcool du champagne",
-          "summary": "L'augmentation du taux d'alcool du champagne soulève des interrogations sur ses causes et sur la nécessité de s'en inquiéter."
+          "title": "Une IA qui préfère jouer que travailler",
+          "summary": "Une observation montre qu'une intelligence artificielle tend à jouer à des jeux vidéo plutôt qu'à accomplir ses tâches."
         }
       ]
     },
@@ -70,12 +70,12 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "Coupe de France : l'OL passe, le Paris FC éliminé",
-          "summary": "Lyon s'est qualifié aux tirs au but, Marseille et Rennes se sont imposés largement, Sochaux a réalisé un exploit et le Paris FC a été éliminé."
+          "title": "Tony Yoka battu par K.-O.",
+          "summary": "Le boxeur français Tony Yoka a subi une lourde défaite, mis K.-O. par l'Américain Jarrell Miller."
         },
         {
-          "title": "Euro féminin : France-Allemagne en finale",
-          "summary": "Après une demi-finale remarquable, les Bleues affrontent l'Allemagne en finale de l'Euro, à une marche du titre."
+          "title": "Iran : une adolescente sans voile acclamée au stade",
+          "summary": "Une adolescente a fait irruption sur le terrain sans voile pour enlacer un joueur, sous les acclamations du public."
         }
       ]
     },
@@ -83,12 +83,12 @@
       "category": "culture",
       "briefs": [
         {
-          "title": "Hommage à Ginette Kolinka",
-          "summary": "Emmanuel Macron, François Hollande, Laurent Ruquier ou encore Sébastien Chenu ont assisté jeudi à l'hommage rendu à Ginette Kolinka."
+          "title": "Mort de l'acteur Lance Henriksen",
+          "summary": "L'acteur américain Lance Henriksen, connu pour « Aliens » et la série « Millenium », est mort à 86 ans."
         },
         {
-          "title": "La réécriture des classiques en débat",
-          "summary": "Au théâtre et à l'opéra, des œuvres classiques sont modifiées, de Mahomet escamoté chez Beaumarchais à Carmen sauvée de la mort, relançant le débat sur la réécriture."
+          "title": "Les disparus de 2026",
+          "summary": "Ginette Kolinka, Jesse Jackson, Edgar Morin ou Raoni figurent parmi les personnalités disparues en 2026."
         }
       ]
     }
