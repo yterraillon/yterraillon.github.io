@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Attentat déjoué contre LFI",
-          "summary": "Deux jeunes projetaient un attentat, notamment contre LFI, avec de la ricine ; des personnalités du RN étaient aussi visées, et Raphaël Glucksmann a condamné ce projet."
+          "title": "Amine Kessaci rallie Raphaël Glucksmann",
+          "summary": "Amine Kessaci, qui quitte les Écologistes en affirmant ne jamais pouvoir militer pour LFI, rejoint officiellement Raphaël Glucksmann, également soutenu par Bernard Cazeneuve pour 2027."
         },
         {
-          "title": "Présidentielle 2027 : Lisnard et Mélenchon au coude-à-coude",
-          "summary": "Selon un nouveau sondage, David Lisnard et Jean-Luc Mélenchon se disputent la deuxième place derrière Marine Le Pen, et le président de l'UDI n'exclut pas de soutenir Lisnard."
+          "title": "Mélenchon veut limoger le gouverneur de la Banque de France",
+          "summary": "En cas de victoire à la présidentielle 2027, Jean-Luc Mélenchon promet de limoger le gouverneur de la Banque de France, tandis que Glucksmann tente de le rattraper à gauche."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "Jean-Noël Barrot brièvement entré à Gaza",
-          "summary": "Le chef de la diplomatie française est entré brièvement à Gaza, une première pour un ministre des Affaires étrangères."
+          "title": "Ukraine : Zelensky et Trump se sont parlé",
+          "summary": "Kiev frappe avec un nouveau missile tactique et Zelensky dit avoir échangé avec Trump avant les trêves de fin d'année, alors que Moscou sonde l'opinion sur un recours à l'arme nucléaire."
         },
         {
-          "title": "Guerre en Ukraine : l'ombre de Moscou en Europe",
-          "summary": "La Russie est soupçonnée derrière une explosion en Serbie, tandis que des « saboteurs » ont été arrêtés en Pologne."
+          "title": "Emmanuel Macron au Liban",
+          "summary": "Le président s'est rendu au Liban, où des soldats français servent au sein de la Finul, la force de l'ONU déployée dans le sud du pays."
         }
       ]
     },
@@ -31,12 +31,12 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "Vague de cyberattaques contre les enseignes",
-          "summary": "Après E. Leclerc, des données de clients d'IKEA et de Fnac-Darty ont été exposées, tandis que Bercy et la Banque de France alertent sur l'exposition du secteur financier."
+          "title": "Un emprunt record de 340 milliards d'euros en 2027",
+          "summary": "La France sera contrainte d'emprunter 340 milliards d'euros sur les marchés en 2027, un niveau jamais atteint."
         },
         {
-          "title": "Automobile : pas de compromis européen",
-          "summary": "L'UE n'a pas trouvé d'accord pour soutenir son industrie automobile face à la concurrence chinoise, sur fond de débat autour d'un « Made in Europe » élargi au Japon ou à la Corée du Sud."
+          "title": "Cyberattaques : garder du liquide pour les fêtes ?",
+          "summary": "Face aux risques de cyberattaques, la question se pose de conserver de l'argent liquide chez soi pendant les fêtes de fin d'année."
         }
       ]
     },
@@ -44,12 +44,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Trafic d'armes hors norme à Strasbourg",
-          "summary": "Un armurier strasbourgeois et ses deux fils sont au cœur d'un trafic portant sur 1130 armes et deux tonnes de munitions, avec douze interpellations."
+          "title": "Sept « super importateurs » de cocaïne interpellés",
+          "summary": "Sept importateurs de cocaïne présentés comme étant « du top national » français ont été interpellés au cours de l'année 2026."
         },
         {
-          "title": "La BCE conseille de garder du liquide chez soi",
-          "summary": "Face au risque de cyberattaques bancaires, la Banque centrale européenne recommande aux Européens de conserver une petite réserve d'argent liquide à domicile."
+          "title": "Le « nihilisme violent » inquiète l'antiterrorisme",
+          "summary": "Cette mouvance place des adolescents dans le viseur de l'antiterrorisme, qui réclame par ailleurs un procès pour la « revenante » de Daesh Margaux Dubreuil."
         }
       ]
     },
@@ -57,12 +57,12 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "Ce que l'on sait du coronavirus MERS",
-          "summary": "Mortalité, symptômes et cas signalés en Chine : point sur les connaissances concernant le coronavirus MERS."
+          "title": "Une arnaque aux sentiments fabriquée par IA",
+          "summary": "Enfant dans le coma, mère désespérée, fausse cagnotte : une escroquerie aux sentiments générée par intelligence artificielle circule et appelle à la vigilance."
         },
         {
-          "title": "Une IA qui préfère jouer que travailler",
-          "summary": "Une observation montre qu'une intelligence artificielle tend à jouer à des jeux vidéo plutôt qu'à accomplir ses tâches."
+          "title": "Un « Nutri-Score » pour la musique face à l'IA",
+          "summary": "Le chroniqueur Alex Jaffray plaide pour un étiquetage de la musique, sur le modèle des produits transformés, afin d'identifier les créations issues de l'IA."
         }
       ]
     },
@@ -70,12 +70,12 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "Tony Yoka battu par K.-O.",
-          "summary": "Le boxeur français Tony Yoka a subi une lourde défaite, mis K.-O. par l'Américain Jarrell Miller."
+          "title": "Mort de Maradona : jusqu'à dix ans de prison",
+          "summary": "Le tribunal a condamné les trois principaux accusés du procès de la mort de Diego Maradona à des peines de huit à dix ans de prison."
         },
         {
-          "title": "Iran : une adolescente sans voile acclamée au stade",
-          "summary": "Une adolescente a fait irruption sur le terrain sans voile pour enlacer un joueur, sous les acclamations du public."
+          "title": "Pauline Ferrand-Prévot devient Van Baarle",
+          "summary": "La championne cycliste explique avoir choisi de se faire appeler Van Baarle, confiant ne pas connaître son père biologique."
         }
       ]
     },
@@ -83,12 +83,12 @@
       "category": "culture",
       "briefs": [
         {
-          "title": "Mort de l'acteur Lance Henriksen",
-          "summary": "L'acteur américain Lance Henriksen, connu pour « Aliens » et la série « Millenium », est mort à 86 ans."
+          "title": "Brad Pitt de retour en Cliff Booth",
+          "summary": "Brad Pitt est jugé en grande forme dans « Les Nouvelles mésaventures de Cliff Booth », où il campe un personnage incroyablement cool et totalement paumé."
         },
         {
-          "title": "Les disparus de 2026",
-          "summary": "Ginette Kolinka, Jesse Jackson, Edgar Morin ou Raoni figurent parmi les personnalités disparues en 2026."
+          "title": "Les personnalités disparues en 2026",
+          "summary": "Ginette Kolinka, Jesse Jackson, Edgar Morin ou Raoni figurent parmi les personnalités qui nous ont quittés au cours de l'année 2026."
         }
       ]
     }
