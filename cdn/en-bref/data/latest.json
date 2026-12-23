@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Amine Kessaci rallie Raphaël Glucksmann",
-          "summary": "Amine Kessaci, qui quitte les Écologistes en affirmant ne jamais pouvoir militer pour LFI, rejoint officiellement Raphaël Glucksmann, également soutenu par Bernard Cazeneuve pour 2027."
+          "title": "Présidentielle 2027 avancée d'une semaine",
+          "summary": "Le premier tour de la présidentielle aura lieu le 11 avril et le second le 25 avril, un changement de calendrier que Jean-Luc Mélenchon qualifie de « situation insupportable »."
         },
         {
-          "title": "Mélenchon veut limoger le gouverneur de la Banque de France",
-          "summary": "En cas de victoire à la présidentielle 2027, Jean-Luc Mélenchon promet de limoger le gouverneur de la Banque de France, tandis que Glucksmann tente de le rattraper à gauche."
+          "title": "Passe d'armes entre Lisnard et Le Maire",
+          "summary": "David Lisnard a répliqué à Bruno Le Maire, qui émettait des réserves sur son projet, en l'invitant à ne pas perdre son temps à critiquer sa politique."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "Ukraine : Zelensky et Trump se sont parlé",
-          "summary": "Kiev frappe avec un nouveau missile tactique et Zelensky dit avoir échangé avec Trump avant les trêves de fin d'année, alors que Moscou sonde l'opinion sur un recours à l'arme nucléaire."
+          "title": "Ukraine : un engin russe abattu en Finlande",
+          "summary": "Un engin volant russe a été abattu en Finlande, tandis que des frappes ont fait plusieurs morts à Kiev et Zaporijjia ; Valeri Zaloujny apparaît comme le principal rival de Zelensky."
         },
         {
-          "title": "Emmanuel Macron au Liban",
-          "summary": "Le président s'est rendu au Liban, où des soldats français servent au sein de la Finul, la force de l'ONU déployée dans le sud du pays."
+          "title": "Espagne : une ville gagne le gros lot de Noël",
+          "summary": "Des centaines d'habitants d'une même petite ville espagnole se partagent le gros lot de la traditionnelle loterie de Noël."
         }
       ]
     },
@@ -31,12 +31,12 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "Un emprunt record de 340 milliards d'euros en 2027",
-          "summary": "La France sera contrainte d'emprunter 340 milliards d'euros sur les marchés en 2027, un niveau jamais atteint."
+          "title": "Intermarché retire des grandes marques",
+          "summary": "Des produits Danone, Magnum, Mondelez et Kronenbourg devraient bientôt disparaître des rayons d'Intermarché."
         },
         {
-          "title": "Cyberattaques : garder du liquide pour les fêtes ?",
-          "summary": "Face aux risques de cyberattaques, la question se pose de conserver de l'argent liquide chez soi pendant les fêtes de fin d'année."
+          "title": "Les commerçants face aux vols à l'étalage",
+          "summary": "Confrontés à l'augmentation des vols à l'étalage, des commerçants se disent démunis et passent leurs après-midi à surveiller leurs caméras."
         }
       ]
     },
@@ -44,12 +44,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Sept « super importateurs » de cocaïne interpellés",
-          "summary": "Sept importateurs de cocaïne présentés comme étant « du top national » français ont été interpellés au cours de l'année 2026."
+          "title": "Incendie mortel dans une chambre de bonne à Paris",
+          "summary": "L'incendie d'une chambre de bonne dans les beaux quartiers de Paris a fait deux morts et entraîné l'évacuation de 50 personnes."
         },
         {
-          "title": "Le « nihilisme violent » inquiète l'antiterrorisme",
-          "summary": "Cette mouvance place des adolescents dans le viseur de l'antiterrorisme, qui réclame par ailleurs un procès pour la « revenante » de Daesh Margaux Dubreuil."
+          "title": "Brest : enquête après une menace d'attentat",
+          "summary": "Une enquête a été ouverte à Brest après la réception d'un mail annonçant un attentat pour le 25 décembre."
         }
       ]
     },
@@ -57,12 +57,12 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "Une arnaque aux sentiments fabriquée par IA",
-          "summary": "Enfant dans le coma, mère désespérée, fausse cagnotte : une escroquerie aux sentiments générée par intelligence artificielle circule et appelle à la vigilance."
+          "title": "Cyberattaques et argent liquide pour les fêtes",
+          "summary": "Face aux risques de cyberattaques, la question se pose de garder de l'argent liquide chez soi pendant les fêtes de fin d'année."
         },
         {
-          "title": "Un « Nutri-Score » pour la musique face à l'IA",
-          "summary": "Le chroniqueur Alex Jaffray plaide pour un étiquetage de la musique, sur le modèle des produits transformés, afin d'identifier les créations issues de l'IA."
+          "title": "Polynésie menacée par la dépression Zita",
+          "summary": "Rafales, vagues et pluies menacent quatre îles de Polynésie française sous l'effet de la dépression tropicale Zita, avant Tahiti."
         }
       ]
     },
@@ -70,12 +70,12 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "Mort de Maradona : jusqu'à dix ans de prison",
-          "summary": "Le tribunal a condamné les trois principaux accusés du procès de la mort de Diego Maradona à des peines de huit à dix ans de prison."
+          "title": "XV de France : la FFR s'explique sur Servat",
+          "summary": "La Fédération française de rugby a livré sa version de l'éviction controversée de l'entraîneur William Servat du staff du XV de France."
         },
         {
-          "title": "Pauline Ferrand-Prévot devient Van Baarle",
-          "summary": "La championne cycliste explique avoir choisi de se faire appeler Van Baarle, confiant ne pas connaître son père biologique."
+          "title": "L'Asvel s'enfonce dans la crise",
+          "summary": "L'Asvel de Tony Parker enchaîne les défaites et se rapproche de la pire série de l'histoire du basket européen."
         }
       ]
     },
@@ -83,12 +83,12 @@
       "category": "culture",
       "briefs": [
         {
-          "title": "Brad Pitt de retour en Cliff Booth",
-          "summary": "Brad Pitt est jugé en grande forme dans « Les Nouvelles mésaventures de Cliff Booth », où il campe un personnage incroyablement cool et totalement paumé."
+          "title": "Clint Eastwood est mort à 96 ans",
+          "summary": "Légende du cinéma américain, acteur de « L'Inspecteur Harry » et réalisateur de « Million Dollar Baby », Clint Eastwood est mort à 96 ans, salué par des hommages du monde entier."
         },
         {
-          "title": "Les personnalités disparues en 2026",
-          "summary": "Ginette Kolinka, Jesse Jackson, Edgar Morin ou Raoni figurent parmi les personnalités qui nous ont quittés au cours de l'année 2026."
+          "title": "« I play Rocky », biopic sur Stallone",
+          "summary": "Le film « I play Rocky » retrace le parcours de Sylvester Stallone avant qu'il ne devienne une star grâce à Rocky."
         }
       ]
     }
