@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Présidentielle 2027 avancée d'une semaine",
-          "summary": "Le premier tour de la présidentielle aura lieu le 11 avril et le second le 25 avril, un changement de calendrier que Jean-Luc Mélenchon qualifie de « situation insupportable »."
+          "title": "Présidentielle 2027 : le changement de dates fait débat",
+          "summary": "Le décalage de l'élection pourrait priver de vote près de 16 000 jeunes selon une vérification, une députée LFI accusant Emmanuel Macron d'en écarter 30 000."
         },
         {
-          "title": "Passe d'armes entre Lisnard et Le Maire",
-          "summary": "David Lisnard a répliqué à Bruno Le Maire, qui émettait des réserves sur son projet, en l'invitant à ne pas perdre son temps à critiquer sa politique."
+          "title": "Teddy Riner lance sa campagne en Guadeloupe",
+          "summary": "Candidat à la présidentielle 2027, Teddy Riner organise samedi son premier meeting en Guadeloupe, tandis que David Lisnard confirme vouloir expulser des HLM les familles de « délinquants »."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "Ukraine : un engin russe abattu en Finlande",
-          "summary": "Un engin volant russe a été abattu en Finlande, tandis que des frappes ont fait plusieurs morts à Kiev et Zaporijjia ; Valeri Zaloujny apparaît comme le principal rival de Zelensky."
+          "title": "Ukraine : une trêve de Noël fragile",
+          "summary": "Après une journée de bombardements russes sur Kiev, une trêve de Noël a débuté, Moscou et Kiev s'accusant déjà mutuellement de violations."
         },
         {
-          "title": "Espagne : une ville gagne le gros lot de Noël",
-          "summary": "Des centaines d'habitants d'une même petite ville espagnole se partagent le gros lot de la traditionnelle loterie de Noël."
+          "title": "Macron somme l'Iran de cesser ses « actions hostiles »",
+          "summary": "Emmanuel Macron affirme avoir demandé au président iranien Massoud Pezeshkian de mettre fin aux « actions hostiles » visant la France."
         }
       ]
     },
@@ -31,12 +31,8 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "Intermarché retire des grandes marques",
-          "summary": "Des produits Danone, Magnum, Mondelez et Kronenbourg devraient bientôt disparaître des rayons d'Intermarché."
-        },
-        {
-          "title": "Les commerçants face aux vols à l'étalage",
-          "summary": "Confrontés à l'augmentation des vols à l'étalage, des commerçants se disent démunis et passent leurs après-midi à surveiller leurs caméras."
+          "title": "Les jouets français résistent aux géants",
+          "summary": "Janod, Djeco ou Jeujura parviennent à tenir face à Lego ou Pokémon, alors que les consoles PlayStation 5 et Xbox connaissent des pénuries avant Noël."
         }
       ]
     },
@@ -44,12 +40,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Incendie mortel dans une chambre de bonne à Paris",
-          "summary": "L'incendie d'une chambre de bonne dans les beaux quartiers de Paris a fait deux morts et entraîné l'évacuation de 50 personnes."
+          "title": "Pantin : une des jumelles jetées par la fenêtre est morte",
+          "summary": "L'un des deux bébés jetés par une fenêtre à Pantin est décédé, et un rassemblement est organisé dans le quartier."
         },
         {
-          "title": "Brest : enquête après une menace d'attentat",
-          "summary": "Une enquête a été ouverte à Brest après la réception d'un mail annonçant un attentat pour le 25 décembre."
+          "title": "Les urgences menacées de saturation à Noël",
+          "summary": "Virus hivernaux, malaises après les repas ou autodiagnostic par IA risquent d'engorger les services d'urgences pendant les fêtes."
         }
       ]
     },
@@ -57,12 +53,8 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "Cyberattaques et argent liquide pour les fêtes",
-          "summary": "Face aux risques de cyberattaques, la question se pose de garder de l'argent liquide chez soi pendant les fêtes de fin d'année."
-        },
-        {
-          "title": "Polynésie menacée par la dépression Zita",
-          "summary": "Rafales, vagues et pluies menacent quatre îles de Polynésie française sous l'effet de la dépression tropicale Zita, avant Tahiti."
+          "title": "La Nasa capture un « sapin de Noël » céleste",
+          "summary": "La Nasa a photographié en rayons X une structure cosmique ressemblant à un sapin de Noël, avec branches, boules et guirlandes."
         }
       ]
     },
@@ -70,12 +62,8 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "XV de France : la FFR s'explique sur Servat",
-          "summary": "La Fédération française de rugby a livré sa version de l'éviction controversée de l'entraîneur William Servat du staff du XV de France."
-        },
-        {
-          "title": "L'Asvel s'enfonce dans la crise",
-          "summary": "L'Asvel de Tony Parker enchaîne les défaites et se rapproche de la pire série de l'histoire du basket européen."
+          "title": "Le calendrier sportif bousculé par la présidentielle",
+          "summary": "Le décalage des dates de l'élection présidentielle de 2027 piège Paris-Roubaix et perturbe le calendrier du rugby."
         }
       ]
     },
@@ -83,12 +71,12 @@
       "category": "culture",
       "briefs": [
         {
-          "title": "Clint Eastwood est mort à 96 ans",
-          "summary": "Légende du cinéma américain, acteur de « L'Inspecteur Harry » et réalisateur de « Million Dollar Baby », Clint Eastwood est mort à 96 ans, salué par des hommages du monde entier."
+          "title": "Mort de Clint Eastwood",
+          "summary": "L'acteur et réalisateur Clint Eastwood est mort, laissant des rôles cultes comme « l'Inspecteur Harry » ou « Million Dollar Baby »."
         },
         {
-          "title": "« I play Rocky », biopic sur Stallone",
-          "summary": "Le film « I play Rocky » retrace le parcours de Sylvester Stallone avant qu'il ne devienne une star grâce à Rocky."
+          "title": "Les vitraux de Notre-Dame relancent la polémique",
+          "summary": "Les nouveaux vitraux de Notre-Dame suscitent toujours la controverse, désormais centrée sur l'obstination prêtée à Emmanuel Macron."
         }
       ]
     }
