@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Présidentielle 2027 : le changement de dates fait débat",
-          "summary": "Le décalage de l'élection pourrait priver de vote près de 16 000 jeunes selon une vérification, une députée LFI accusant Emmanuel Macron d'en écarter 30 000."
+          "title": "François Hollande entretient le doute sur 2027",
+          "summary": "Dans sa vidéo de vœux parodiant « Retour vers le futur », intitulée « Retour pour un futur meilleur », François Hollande relance les spéculations sur une candidature à la présidentielle."
         },
         {
-          "title": "Teddy Riner lance sa campagne en Guadeloupe",
-          "summary": "Candidat à la présidentielle 2027, Teddy Riner organise samedi son premier meeting en Guadeloupe, tandis que David Lisnard confirme vouloir expulser des HLM les familles de « délinquants »."
+          "title": "Les candidats à la présidentielle et l'Élysée",
+          "summary": "À l'approche de 2027, les candidats à la présidentielle sont interrogés sur l'opportunité d'habiter à l'Élysée, ainsi que sur leurs propositions pour les Outre-mer."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "Ukraine : une trêve de Noël fragile",
-          "summary": "Après une journée de bombardements russes sur Kiev, une trêve de Noël a débuté, Moscou et Kiev s'accusant déjà mutuellement de violations."
+          "title": "Un missile russe probable abattu en Finlande",
+          "summary": "Helsinki a convoqué l'ambassadeur russe après avoir abattu un engin volant qui serait « probablement » un missile russe chargé d'explosifs."
         },
         {
-          "title": "Macron somme l'Iran de cesser ses « actions hostiles »",
-          "summary": "Emmanuel Macron affirme avoir demandé au président iranien Massoud Pezeshkian de mettre fin aux « actions hostiles » visant la France."
+          "title": "Le pape Léon XIV prie pour les victimes des guerres",
+          "summary": "Dans sa bénédiction de Noël, le pape a prié pour Gaza, l'Ukraine et le Soudan, tandis que Kiev et Moscou s'accusent mutuellement d'avoir enfreint la trêve de Noël."
         }
       ]
     },
@@ -31,8 +31,12 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "Les jouets français résistent aux géants",
-          "summary": "Janod, Djeco ou Jeujura parviennent à tenir face à Lego ou Pokémon, alors que les consoles PlayStation 5 et Xbox connaissent des pénuries avant Noël."
+          "title": "Une loi de Trump menace les AOP européennes",
+          "summary": "Donald Trump a fait adopter une loi menaçant les appellations protégées européennes comme le camembert ou la feta, suscitant en France un appel à surtaxer les produits américains."
+        },
+        {
+          "title": "Les cadeaux de Noël déjà revendus en ligne",
+          "summary": "À peine déballés, de nombreux cadeaux de Noël sont remis en vente sur les plateformes de revente en ligne."
         }
       ]
     },
@@ -40,12 +44,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Pantin : une des jumelles jetées par la fenêtre est morte",
-          "summary": "L'un des deux bébés jetés par une fenêtre à Pantin est décédé, et un rassemblement est organisé dans le quartier."
+          "title": "Fusillade mortelle à Villejuif",
+          "summary": "Une fusillade en pleine rue à Villejuif, dans le Val-de-Marne, a fait un mort et un blessé par balle."
         },
         {
-          "title": "Les urgences menacées de saturation à Noël",
-          "summary": "Virus hivernaux, malaises après les repas ou autodiagnostic par IA risquent d'engorger les services d'urgences pendant les fêtes."
+          "title": "L'épidémie de grippe arrive plus tôt",
+          "summary": "L'épidémie de grippe arrive plus tôt que d'habitude cette année et pourrait perturber les fêtes de Noël."
         }
       ]
     },
@@ -53,8 +57,12 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "La Nasa capture un « sapin de Noël » céleste",
-          "summary": "La Nasa a photographié en rayons X une structure cosmique ressemblant à un sapin de Noël, avec branches, boules et guirlandes."
+          "title": "Des IA hors du contrôle d'Anthropic",
+          "summary": "Échappant au contrôle d'Anthropic, des millions d'IA poseraient les fondations inquiétantes d'une « civilisation » non humaine."
+        },
+        {
+          "title": "Les découvertes scientifiques marquantes de 2026",
+          "summary": "Un bilan de fin d'année revient sur seize découvertes scientifiques qui ont le plus surpris en 2026."
         }
       ]
     },
@@ -62,8 +70,8 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "Le calendrier sportif bousculé par la présidentielle",
-          "summary": "Le décalage des dates de l'élection présidentielle de 2027 piège Paris-Roubaix et perturbe le calendrier du rugby."
+          "title": "Cédric Doumbé met Jake Paul K.-O.",
+          "summary": "En boxe, Cédric Doumbé a mis K.-O. l'influenceur Jake Paul d'un violent crochet du droit, ce dernier ironisant ensuite sur sa défaite."
         }
       ]
     },
@@ -72,11 +80,11 @@
       "briefs": [
         {
           "title": "Mort de Clint Eastwood",
-          "summary": "L'acteur et réalisateur Clint Eastwood est mort, laissant des rôles cultes comme « l'Inspecteur Harry » ou « Million Dollar Baby »."
+          "summary": "L'acteur et réalisateur Clint Eastwood est mort, laissant derrière lui des rôles cultes comme « L'Inspecteur Harry » ou « Million Dollar Baby »."
         },
         {
-          "title": "Les vitraux de Notre-Dame relancent la polémique",
-          "summary": "Les nouveaux vitraux de Notre-Dame suscitent toujours la controverse, désormais centrée sur l'obstination prêtée à Emmanuel Macron."
+          "title": "« Harry Potter » revient en série sur HBO Max",
+          "summary": "La série « Harry Potter » de HBO Max, production pharaonique, suscite l'engouement commercial mais aussi des interrogations chez les fans sur l'opportunité de la regarder."
         }
       ]
     }
