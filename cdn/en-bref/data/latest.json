@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "La présidentielle 2027 déjà dans les esprits",
-          "summary": "À quelques mois de l'élection présidentielle de 2027, un « bingo de Noël » recense les thèmes et figures attendus de la campagne."
+          "title": "Présidentielle 2027 : Riner en meeting, soutiens pour Villepin",
+          "summary": "Teddy Riner a tenu son premier meeting en Guadeloupe, tandis que 120 personnalités, dont 29 maires, ont signé une tribune de soutien à Dominique de Villepin."
         },
         {
-          "title": "Un Gabonais sous OQTF conteste son assignation",
-          "summary": "En Vendée, un Gabonais visé par une OQTF conteste son assignation à résidence, le lieu de pointage se trouvant selon lui à « deux heures de marche »."
+          "title": "Sébastien Lecornu en Guyane pour le Nouvel An",
+          "summary": "Le Premier ministre passera le réveillon du 31 décembre en Guyane auprès des militaires engagés contre l'orpaillage illégal."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "Ukraine : fin de la trêve de Noël, Kiev bombardée",
-          "summary": "À la fin de la trêve de Noël, des missiles russes se sont abattus sur Kiev, privant 3 000 immeubles de chauffage, tandis qu'un missile russe a été retrouvé en Finlande."
+          "title": "Liban : frappes israéliennes et mort d'un chef du Hezbollah",
+          "summary": "Israël a bombardé le sud de Beyrouth pour la première fois en six mois et frappé l'Est du Liban, tandis que le Hezbollah annonce la mort de son chef militaire."
         },
         {
-          "title": "Tensions entre Cuba et les États-Unis",
-          "summary": "Un navire de guerre américain a été repéré au large de Cuba, où des civils de La Havane se préparent à un éventuel assaut américain."
+          "title": "Cameroun : 21 morts avant un concert de Tiakola",
+          "summary": "Une bousculade survenue samedi avant un concert du rappeur français Tiakola au Cameroun a fait 21 morts."
         }
       ]
     },
@@ -31,12 +31,12 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "McDonald's et le groupe Bertrand dans une course au gigantisme",
-          "summary": "Les deux enseignes de restauration multiplient les implantations et tissent leur toile sur le territoire français."
+          "title": "Fermeture définitive du BHV à Paris",
+          "summary": "Le grand magasin parisien BHV, enseigne mythique de la capitale, ferme ses portes ce dimanche."
         },
         {
-          "title": "Les DPE de classe C bientôt la norme",
-          "summary": "Une évolution du calcul du diagnostic de performance énergétique va classer de nombreux logements en C, même sans travaux, une mesure critiquée."
+          "title": "Le calendrier des intérêts de l'épargne",
+          "summary": "Les banques versent selon des calendriers différents les intérêts annuels de l'épargne accumulés en 2026."
         }
       ]
     },
@@ -44,12 +44,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Bébés défenestrés à Pantin : le suspect mis en examen",
-          "summary": "Le suspect, qui nie les faits, a été mis en examen pour meurtre et tentative de meurtre après la défenestration de bébés à Pantin."
+          "title": "Disparition de Joy, 15 ans, en Meurthe-et-Moselle",
+          "summary": "À Bauzemont, un canal a été vidé dans les recherches pour retrouver Joy, 15 ans, dont le père ne croit pas à une fugue."
         },
         {
-          "title": "Le rappeur Maes interpellé au Maroc",
-          "summary": "Le rappeur Maes, soupçonné d'avoir commandité des assassinats en Seine-Saint-Denis, a été interpellé au Maroc."
+          "title": "La marche contre le racisme attendue à Trappes",
+          "summary": "Partie de Marseille il y a plus d'un mois, la marche contre le racisme doit arriver à Trappes ce dimanche."
         }
       ]
     },
@@ -57,12 +57,12 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "Charles III met en garde contre l'IA",
-          "summary": "Le roi Charles III a appelé à ne pas laisser l'intelligence artificielle « éclipser » notre humanité."
+          "title": "Réparations en cours sur l'ISS",
+          "summary": "Deux astronautes de la Station spatiale internationale reprennent leur chantier de réparation lors d'une sortie dans l'espace."
         },
         {
-          "title": "L'« âge biologique » d'Apple inquiète",
-          "summary": "La nouvelle application Santé d'Apple calcule un « âge biologique » dont les résultats peuvent susciter l'inquiétude des utilisateurs."
+          "title": "Les lunettes Ray Neo GT face aux casques VR",
+          "summary": "Les lunettes Ray Neo GT, pensées pour les jeux vidéo, films et séries, ambitionnent de remplacer les casques de réalité virtuelle."
         }
       ]
     },
@@ -70,8 +70,8 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "« I play Rocky », biopic sur les débuts de Stallone",
-          "summary": "Un biopic retrace le parcours de Sylvester Stallone avant la célébrité, à l'époque de la création du boxeur Rocky."
+          "title": "Top 14 : multiplex du Boxing Day",
+          "summary": "Lors du multiplex du Boxing Day en Top 14, La Rochelle a résisté, l'UBB s'est montrée offensive et Montpellier a connu des difficultés."
         }
       ]
     },
@@ -79,12 +79,12 @@
       "category": "culture",
       "briefs": [
         {
-          "title": "Mort de Clint Eastwood",
-          "summary": "L'acteur et réalisateur Clint Eastwood est mort, laissant derrière lui des rôles cultes comme « L'Inspecteur Harry » ou « Million Dollar Baby »."
+          "title": "Bardot : conflit entre son compagnon et sa fondation",
+          "summary": "Un an après la mort de Brigitte Bardot, Bernard d'Ormale a frappé et insulté le président de la Fondation Brigitte Bardot après une messe à Saint-Tropez."
         },
         {
-          "title": "La série Harry Potter de HBO fait débat",
-          "summary": "Plus sombre que les romans, la nouvelle série Harry Potter de HBO Max interroge les fans, partagés entre curiosité et dilemme sur l'opportunité de la regarder."
+          "title": "La maison de De Gaulle classée monument historique",
+          "summary": "La maison du général de Gaulle à Colombey-les-Deux-Églises a été classée monument historique."
         }
       ]
     }
