@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Lisnard veut rétablir le septennat",
-          "summary": "Candidat à la présidentielle 2027, David Lisnard propose un septennat renouvelable une fois et s'inspire du « modèle canadien » sur l'immigration, alors que Macron prépare ses derniers vœux."
+          "title": "Fin du remboursement des ordonnances des médecins de secteur 3",
+          "summary": "À partir du 1er janvier, les ordonnances délivrées par les médecins de secteur 3, non conventionnés, ne seront plus remboursées."
         },
         {
-          "title": "Cuba s'invite dans la campagne",
-          "summary": "Mélenchon s'oppose à Trump après les frappes sur Cuba et LFI appelle à un rassemblement de solidarité lundi soir à Paris, tandis que Riner tente de relancer sa campagne."
+          "title": "Délai supplémentaire pour payer les amendes",
+          "summary": "Un délai supplémentaire est accordé pour régler les contraventions en raison d'une possible cyberattaque."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "Les États-Unis frappent Cuba",
-          "summary": "Trump a annoncé une frappe sur le port de La Havane visant un programme de drones et menace d'une attaque « dévastatrice » ; Cuba rompt ses relations diplomatiques, Macron appelle à la retenue."
+          "title": "Frappes américaines sur Cuba",
+          "summary": "Après les frappes des États-Unis sur Cuba, le chef de l'ONU appelle à renoncer à toute nouvelle action militaire et Vladimir Poutine affiche sa « ferme solidarité » avec La Havane."
         },
         {
-          "title": "Missile russe en Finlande",
-          "summary": "L'enquête confirme que l'engin abattu dans le ciel finlandais est un missile russe ; Vladimir Poutine invoque une « défaillance technique »."
+          "title": "Guerre en Ukraine : nouvelles frappes à Zaporijjia",
+          "summary": "Au moins quatre personnes sont mortes dans des attaques russes à Zaporijjia, alors qu'un nouvel échange de prisonniers se prépare."
         }
       ]
     },
@@ -31,12 +31,12 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "Fermeture du BHV à Paris",
-          "summary": "Le mythique grand magasin parisien BHV ferme définitivement ses portes ce dimanche."
+          "title": "Ce qui change pour le budget en janvier 2027",
+          "summary": "Retraites, gaz, DPE, Navigo et malus écologique figurent parmi les changements qui toucheront le budget des ménages en janvier 2027."
         },
         {
-          "title": "Trump s'en prend à la Fed",
-          "summary": "Donald Trump qualifie la banque centrale américaine de pire ennemi des États-Unis, devant la Russie et la Chine."
+          "title": "Les hausses de prix attendues en 2027",
+          "summary": "Des experts détaillent les hausses de prix auxquelles les Français doivent s'attendre en 2027."
         }
       ]
     },
@@ -44,12 +44,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Joy retrouvée morte en Meurthe-et-Moselle",
-          "summary": "Le corps découvert dans le canal est bien celui de Joy, 15 ans, disparue près du village de Bauzemont."
+          "title": "Mort de Joy Valentin : l'autopsie confirme un accident",
+          "summary": "L'autopsie confirme que la mort de l'adolescente Joy Valentin, portée disparue, est d'origine accidentelle."
         },
         {
-          "title": "Fillette tuée dans un manège",
-          "summary": "Une fillette est morte après un accident de manège à La Grande-Motte, dans l'Hérault, un drame qui rappelle d'autres accidents similaires."
+          "title": "La doyenne des Français meurt à 114 ans",
+          "summary": "Madeleine Dellamonica, doyenne des Français, est morte à 114 ans dans les Yvelines."
         }
       ]
     },
@@ -57,8 +57,8 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "Du paracétamol « Made in France »",
-          "summary": "Des boîtes de paracétamol produites en France seront disponibles en pharmacie à partir de juillet."
+          "title": "Le site des données cadastrales piraté",
+          "summary": "Le site des données cadastrales a été visé par une cyberattaque, sur fond de multiplication des attaques informatiques pendant les fêtes de fin d'année."
         }
       ]
     },
@@ -66,8 +66,12 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "Léon Marchand parmi les préférés des Français",
-          "summary": "Le nageur Léon Marchand figure en bonne place dans le Top 50 2026 des personnalités préférées des Français, toujours dominé par Jean-Jacques Goldman."
+          "title": "Les confidences de l'épouse de Michael Schumacher",
+          "summary": "L'épouse de l'ancien pilote Michael Schumacher livre des confidences sur la protection de son mari par sa famille."
+        },
+        {
+          "title": "Fem van Empel évoque sept ans sans règles",
+          "summary": "La triple championne du monde de cyclo-cross Fem van Empel confie ne pas avoir eu ses règles pendant sept ans."
         }
       ]
     },
@@ -75,12 +79,12 @@
       "category": "culture",
       "briefs": [
         {
-          "title": "Les films attendus en 2027",
-          "summary": "Une sélection de vingt films qui devraient attirer les spectateurs en salles en 2027."
+          "title": "Elizabeth Holmes au cœur d'un nouveau film",
+          "summary": "« You Can See Everything », docu-fiction de Nathan Fielder, revient sur l'arnaqueuse de la tech Elizabeth Holmes, après une série et un documentaire."
         },
         {
-          "title": "Retour de « Money Drop »",
-          "summary": "Le jeu télévisé « Money Drop » revient avec Olivier Minne à la présentation et quelques nouveautés."
+          "title": "Les films attendus en 2027",
+          "summary": "Une sélection de vingt films qui doivent donner envie d'aller au cinéma en 2027 est dévoilée."
         }
       ]
     }
