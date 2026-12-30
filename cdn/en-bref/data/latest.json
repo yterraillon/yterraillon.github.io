@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Fin du remboursement des ordonnances des médecins de secteur 3",
-          "summary": "À partir du 1er janvier, les ordonnances délivrées par les médecins de secteur 3, non conventionnés, ne seront plus remboursées."
+          "title": "Lecornu veut accélérer la sécurisation informatique de l'État",
+          "summary": "Après le piratage des sites de l'Assemblée nationale et des élections législatives, Sébastien Lecornu va sommer ses ministres de sécuriser plus vite les systèmes de l'État."
         },
         {
-          "title": "Délai supplémentaire pour payer les amendes",
-          "summary": "Un délai supplémentaire est accordé pour régler les contraventions en raison d'une possible cyberattaque."
+          "title": "Retraites : un abattement fiscal plafonné à 1 000 euros",
+          "summary": "Le plafonnement à 1 000 euros de l'abattement fiscal appliqué aux pensions de retraite va entraîner une perte pour une partie des retraités."
         }
       ]
     },
@@ -19,11 +19,11 @@
       "briefs": [
         {
           "title": "Frappes américaines sur Cuba",
-          "summary": "Après les frappes des États-Unis sur Cuba, le chef de l'ONU appelle à renoncer à toute nouvelle action militaire et Vladimir Poutine affiche sa « ferme solidarité » avec La Havane."
+          "summary": "Le président cubain refuse de « s'agenouiller » après les frappes ordonnées par Trump, qui évoque des discussions avec La Havane ; Poutine a abordé ces attaques lors d'un échange avec lui."
         },
         {
-          "title": "Guerre en Ukraine : nouvelles frappes à Zaporijjia",
-          "summary": "Au moins quatre personnes sont mortes dans des attaques russes à Zaporijjia, alors qu'un nouvel échange de prisonniers se prépare."
+          "title": "Ukraine : échange de 350 prisonniers par camp",
+          "summary": "Selon la Russie, un échange de 350 prisonniers de chaque côté a eu lieu entre Moscou et Kiev."
         }
       ]
     },
@@ -31,12 +31,12 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "Ce qui change pour le budget en janvier 2027",
-          "summary": "Retraites, gaz, DPE, Navigo et malus écologique figurent parmi les changements qui toucheront le budget des ménages en janvier 2027."
+          "title": "Les États-Unis relancent la « guerre des fromages »",
+          "summary": "Washington cible des fromages français comme le munster ou le neufchâtel, ravivant un conflit commercial ancien avec la France."
         },
         {
-          "title": "Les hausses de prix attendues en 2027",
-          "summary": "Des experts détaillent les hausses de prix auxquelles les Français doivent s'attendre en 2027."
+          "title": "Luca de Meo maintenu à la tête de Kering",
+          "summary": "Malgré des propos polémiques, dont les termes « vaches à lait » et « fous », Luca de Meo reste en poste à la direction du groupe de luxe Kering."
         }
       ]
     },
@@ -44,12 +44,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "Mort de Joy Valentin : l'autopsie confirme un accident",
-          "summary": "L'autopsie confirme que la mort de l'adolescente Joy Valentin, portée disparue, est d'origine accidentelle."
+          "title": "La tempête Eric perturbe le Nouvel An",
+          "summary": "Attendue vendredi sur une grande partie de la France avec des rafales jusqu'à 130 km/h sur les côtes, la tempête Eric entraîne fermetures de plages, traversées annulées et trains à l'arrêt."
         },
         {
-          "title": "La doyenne des Français meurt à 114 ans",
-          "summary": "Madeleine Dellamonica, doyenne des Français, est morte à 114 ans dans les Yvelines."
+          "title": "Joseph Menconi abattu à Cannes",
+          "summary": "Figure du grand banditisme corse, Joseph Menconi a été tué par balle à Cannes."
         }
       ]
     },
@@ -57,8 +57,12 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "Le site des données cadastrales piraté",
-          "summary": "Le site des données cadastrales a été visé par une cyberattaque, sur fond de multiplication des attaques informatiques pendant les fêtes de fin d'année."
+          "title": "Cancer du pancréas : avis favorable pour le Rasonque",
+          "summary": "La Haute Autorité de santé s'est prononcée pour le remboursement du Rasonque, un médicament très attendu par les patients atteints d'un cancer du pancréas."
+        },
+        {
+          "title": "Vague de cyberattaques en France",
+          "summary": "Avec 35 millions de piratages potentiels et la réouverture de l'Antai après une attaque, se pose la question de la protection et de l'indemnisation des données des Français."
         }
       ]
     },
@@ -66,12 +70,8 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "Les confidences de l'épouse de Michael Schumacher",
-          "summary": "L'épouse de l'ancien pilote Michael Schumacher livre des confidences sur la protection de son mari par sa famille."
-        },
-        {
-          "title": "Fem van Empel évoque sept ans sans règles",
-          "summary": "La triple championne du monde de cyclo-cross Fem van Empel confie ne pas avoir eu ses règles pendant sept ans."
+          "title": "Canal+ rend hommage à un assistant réalisateur",
+          "summary": "Faute d'actualité sportive, Canal+ salue la mémoire de son assistant réalisateur, mort en tentant de sauver une femme de la noyade en Bretagne."
         }
       ]
     },
@@ -79,12 +79,12 @@
       "category": "culture",
       "briefs": [
         {
-          "title": "Elizabeth Holmes au cœur d'un nouveau film",
-          "summary": "« You Can See Everything », docu-fiction de Nathan Fielder, revient sur l'arnaqueuse de la tech Elizabeth Holmes, après une série et un documentaire."
+          "title": "Année record pour le cinéma en France",
+          "summary": "Porté notamment par « Spiderman » et « Marsupilami », le cinéma a connu une année record de fréquentation en France en 2026."
         },
         {
-          "title": "Les films attendus en 2027",
-          "summary": "Une sélection de vingt films qui doivent donner envie d'aller au cinéma en 2027 est dévoilée."
+          "title": "Le bilan séries de 2026",
+          "summary": "« Widow's Bay », « The Pitt » et « Off Campus » figurent parmi les prétendantes au titre de meilleure série de l'année 2026."
         }
       ]
     }
