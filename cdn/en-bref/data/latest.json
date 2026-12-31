@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "categories": [
     {
       "category": "politics",
       "briefs": [
         {
-          "title": "Lecornu veut accélérer la sécurisation informatique de l'État",
-          "summary": "Après le piratage des sites de l'Assemblée nationale et des élections législatives, Sébastien Lecornu va sommer ses ministres de sécuriser plus vite les systèmes de l'État."
+          "title": "Sabrina Roubache quitte le gouvernement",
+          "summary": "La ministre de l'Enseignement professionnel, proche d'Emmanuel Macron et macroniste de la première heure, a démissionné du gouvernement."
         },
         {
-          "title": "Retraites : un abattement fiscal plafonné à 1 000 euros",
-          "summary": "Le plafonnement à 1 000 euros de l'abattement fiscal appliqué aux pensions de retraite va entraîner une perte pour une partie des retraités."
+          "title": "Le budget 2027 validé par le Conseil constitutionnel",
+          "summary": "Les Sages ont validé les budgets de l'État et de la Sécurité sociale mais censuré la « taxe Lapin » ; les indemnités de licenciement seront davantage taxées."
         }
       ]
     },
@@ -18,12 +18,12 @@
       "category": "international",
       "briefs": [
         {
-          "title": "Frappes américaines sur Cuba",
-          "summary": "Le président cubain refuse de « s'agenouiller » après les frappes ordonnées par Trump, qui évoque des discussions avec La Havane ; Poutine a abordé ces attaques lors d'un échange avec lui."
+          "title": "Ukraine : la trêve du Nouvel An déjà rompue",
+          "summary": "Des frappes russes ont touché Kharkiv, brisant la trêve annoncée pour le Nouvel An dans la guerre en Ukraine."
         },
         {
-          "title": "Ukraine : échange de 350 prisonniers par camp",
-          "summary": "Selon la Russie, un échange de 350 prisonniers de chaque côté a eu lieu entre Moscou et Kiev."
+          "title": "Crans-Montana, un an après l'incendie",
+          "summary": "La station suisse passe une Saint-Sylvestre sous le signe du recueillement, tandis que l'enquête se poursuit et que les responsabilités restent disputées."
         }
       ]
     },
@@ -31,12 +31,12 @@
       "category": "economy",
       "briefs": [
         {
-          "title": "Les États-Unis relancent la « guerre des fromages »",
-          "summary": "Washington cible des fromages français comme le munster ou le neufchâtel, ravivant un conflit commercial ancien avec la France."
+          "title": "Ce qui change au 1er janvier 2027",
+          "summary": "Chaudières, loyers, soins, timbres et stationnement sont concernés par les nouvelles règles, et la prime d'activité ainsi que le RSA pourraient baisser."
         },
         {
-          "title": "Luca de Meo maintenu à la tête de Kering",
-          "summary": "Malgré des propos polémiques, dont les termes « vaches à lait » et « fous », Luca de Meo reste en poste à la direction du groupe de luxe Kering."
+          "title": "Les 25 ans de l'euro",
+          "summary": "Un quart de siècle après l'arrivée de la monnaie unique, la question se pose de savoir si les prix, comme celui de la baguette, ont augmenté plus vite que les salaires."
         }
       ]
     },
@@ -44,12 +44,12 @@
       "category": "society",
       "briefs": [
         {
-          "title": "La tempête Eric perturbe le Nouvel An",
-          "summary": "Attendue vendredi sur une grande partie de la France avec des rafales jusqu'à 130 km/h sur les côtes, la tempête Eric entraîne fermetures de plages, traversées annulées et trains à l'arrêt."
+          "title": "Tempête Éric : 67 départements en vigilance orange",
+          "summary": "Toute l'Île-de-France est concernée vendredi, les transports sont lourdement perturbés et Sébastien Lecornu appelle à la plus grande prudence au retour du réveillon."
         },
         {
-          "title": "Joseph Menconi abattu à Cannes",
-          "summary": "Figure du grand banditisme corse, Joseph Menconi a été tué par balle à Cannes."
+          "title": "Strasbourg : interpellation dans la cathédrale",
+          "summary": "Un homme a été interpellé après avoir crié « Allahou akbar » dans la cathédrale, entraînant l'évacuation de plusieurs rues de la ville."
         }
       ]
     },
@@ -57,12 +57,8 @@
       "category": "technologyAndScience",
       "briefs": [
         {
-          "title": "Cancer du pancréas : avis favorable pour le Rasonque",
-          "summary": "La Haute Autorité de santé s'est prononcée pour le remboursement du Rasonque, un médicament très attendu par les patients atteints d'un cancer du pancréas."
-        },
-        {
-          "title": "Vague de cyberattaques en France",
-          "summary": "Avec 35 millions de piratages potentiels et la réouverture de l'Antai après une attaque, se pose la question de la protection et de l'indemnisation des données des Français."
+          "title": "Série de cyberattaques contre des sites publics",
+          "summary": "Après un vol de données, le site France Titres a été suspendu, Parcoursup a été ciblé et le site des impôts est hors ligne par précaution jusqu'au 4 janvier."
         }
       ]
     },
@@ -70,8 +66,8 @@
       "category": "sport",
       "briefs": [
         {
-          "title": "Canal+ rend hommage à un assistant réalisateur",
-          "summary": "Faute d'actualité sportive, Canal+ salue la mémoire de son assistant réalisateur, mort en tentant de sauver une femme de la noyade en Bretagne."
+          "title": "Mercato d'hiver : la Ligue 1 menacée de départs",
+          "summary": "Gouiri vers Ipswich ou Cherki au PSG : huit transferts possibles cet hiver pourraient affaiblir le championnat de France."
         }
       ]
     },
@@ -79,12 +75,12 @@
       "category": "culture",
       "briefs": [
         {
-          "title": "Année record pour le cinéma en France",
-          "summary": "Porté notamment par « Spiderman » et « Marsupilami », le cinéma a connu une année record de fréquentation en France en 2026."
+          "title": "2027, une année riche en jeux vidéo",
+          "summary": "Des titres comme « Pokémon », « God of War » ou « Fable » sont attendus en 2027 par les joueurs."
         },
         {
-          "title": "Le bilan séries de 2026",
-          "summary": "« Widow's Bay », « The Pitt » et « Off Campus » figurent parmi les prétendantes au titre de meilleure série de l'année 2026."
+          "title": "Les rétrospectives de 2026",
+          "summary": "Séries de l'année, moments de pop culture avec Céline Dion et clip d'Emmanuel Macron sur une chanson de Michel Delpech reviennent sur l'année écoulée."
         }
       ]
     }
